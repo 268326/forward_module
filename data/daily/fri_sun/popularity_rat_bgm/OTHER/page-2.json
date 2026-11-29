@@ -51,7 +51,7 @@
     "link": null,
     "bgm_id": "568525",
     "bgm_score": 5.3,
-    "bgm_rating_total": 94,
+    "bgm_rating_total": 95,
     "bgm_weekday_id": 6,
     "tmdb_id": "295420",
     "tmdb_site_id": "tv/295420",
@@ -210,6 +210,21 @@
     "bgm_weekday_id": 5
   },
   {
+    "id": "507820",
+    "type": "link",
+    "title": "大王饶命 第三季",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/32/ed/507820_nLOH8.jpg",
+    "releaseDate": "2026-10-03",
+    "mediaType": "anime",
+    "rating": "7.0",
+    "description": "[星期六]",
+    "link": "http://bgm.tv/subject/507820",
+    "bgm_id": "507820",
+    "bgm_score": 7.0,
+    "bgm_rating_total": 53,
+    "bgm_weekday_id": 6
+  },
+  {
     "id": "329096",
     "type": "tmdb",
     "title": "来自远方",
@@ -228,21 +243,6 @@
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "507820",
-    "type": "link",
-    "title": "大王饶命 第三季",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/32/ed/507820_nLOH8.jpg",
-    "releaseDate": "2026-10-03",
-    "mediaType": "anime",
-    "rating": "7.1",
-    "description": "[星期六]",
-    "link": "http://bgm.tv/subject/507820",
-    "bgm_id": "507820",
-    "bgm_score": 7.1,
-    "bgm_rating_total": 52,
-    "bgm_weekday_id": 6
   },
   {
     "id": "276288",

@@ -1,18 +1,18 @@
 [
   {
-    "id": "449346",
+    "id": "712000",
     "type": "link",
-    "title": "大理寺日志 第三季",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/fc/d2/449346_0ql6W.jpg",
-    "releaseDate": "2026-10-15",
+    "title": "牧神记5",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/da/c8/712000_U6uYG.jpg",
+    "releaseDate": "2026-10-18",
     "mediaType": "anime",
-    "rating": "6.6",
-    "description": "[星期四]",
-    "link": "http://bgm.tv/subject/449346",
-    "bgm_id": "449346",
-    "bgm_score": 6.6,
-    "bgm_rating_total": 14,
-    "bgm_weekday_id": 4
+    "rating": "6.1",
+    "description": "[星期日]",
+    "link": "http://bgm.tv/subject/712000",
+    "bgm_id": "712000",
+    "bgm_score": 6.1,
+    "bgm_rating_total": 15,
+    "bgm_weekday_id": 7
   },
   {
     "id": "563508",
@@ -240,6 +240,21 @@
     "bgm_weekday_id": 7
   },
   {
+    "id": "716251",
+    "type": "link",
+    "title": "【活動記録】間章 Dream Interlude「陽ノ下に咲く蓮」（蓮ノ空女学院スクールアイドルクラブ）",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/39/20/716251_y0b05.jpg",
+    "releaseDate": "2026-10-04",
+    "mediaType": "anime",
+    "rating": "5.0",
+    "description": "[星期日]",
+    "link": "http://bgm.tv/subject/716251",
+    "bgm_id": "716251",
+    "bgm_score": 5.0,
+    "bgm_rating_total": 2,
+    "bgm_weekday_id": 7
+  },
+  {
     "id": "337456",
     "type": "tmdb",
     "title": "欢迎光临游之家！from Yu-hachi",
@@ -353,25 +368,5 @@
     "bgm_score": 6.0,
     "bgm_rating_total": 1,
     "bgm_weekday_id": 7
-  },
-  {
-    "id": "315682",
-    "type": "tmdb",
-    "title": "啵普与帕噗与珀尔嗒",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/df/29/635258_JqFf3.jpg",
-    "releaseDate": "2026-10-04",
-    "mediaType": "tv",
-    "rating": "7.0",
-    "description": "[星期日]",
-    "link": null,
-    "bgm_id": "635258",
-    "bgm_score": 7.0,
-    "bgm_rating_total": 1,
-    "bgm_weekday_id": 7,
-    "tmdb_id": "315682",
-    "tmdb_site_id": "tv/315682",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
   }
 ]

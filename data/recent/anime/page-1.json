@@ -98,6 +98,22 @@
     "tmdb_source": "bangumi_data"
   },
   {
+    "id": "326247",
+    "type": "tmdb",
+    "title": "愚者之夜",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/98/2b/661692_pb2g9.jpg",
+    "releaseDate": "2026-11-26",
+    "mediaType": "tv",
+    "rating": "7.2",
+    "description": "12话 /  2026年11月26日 / 湯川敦之 / 安田佳澄 (小学館「ビッグコミックスペリオール」連載中) / ロバート佐藤",
+    "link": null,
+    "tmdb_id": "326247",
+    "tmdb_site_id": "tv/326247",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
     "id": "284580",
     "type": "tmdb",
     "title": "某暗部的少女共栖",
@@ -130,22 +146,6 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "105248",
-    "type": "tmdb",
-    "title": "赛博朋克：边缘行者 2",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/db/94/513878_5f77g.jpg",
-    "releaseDate": "2026-10-20",
-    "mediaType": "tv",
-    "rating": "5.5",
-    "description": "10话 /  2026年10月20日 / 五十嵐海 / CD Projekt（Cyberpunk 2077, set in a universe created by Mike Pondsmith） / 菅野一期",
-    "link": null,
-    "tmdb_id": "105248",
-    "tmdb_site_id": "tv/105248/season/2",
-    "tmdb_season_number": 2,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
     "id": "220542/season/1/episode/49",
     "type": "tmdb",
     "title": "药屋少女的呢喃 第三季",
@@ -158,6 +158,22 @@
     "tmdb_id": "220542/season/1/episode/49",
     "tmdb_site_id": "tv/220542/season/1/episode/49",
     "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
+    "id": "105248",
+    "type": "tmdb",
+    "title": "赛博朋克：边缘行者 2",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/db/94/513878_5f77g.jpg",
+    "releaseDate": "2026-10-20",
+    "mediaType": "tv",
+    "rating": "5.5",
+    "description": "10话 /  2026年10月20日 / 五十嵐海 / CD Projekt（Cyberpunk 2077, set in a universe created by Mike Pondsmith） / 菅野一期",
+    "link": null,
+    "tmdb_id": "105248",
+    "tmdb_site_id": "tv/105248/season/2",
+    "tmdb_season_number": 2,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
   },
@@ -176,25 +192,6 @@
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "326247",
-    "type": "tmdb",
-    "title": "愚者之夜",
-    "posterPath": "https://image.tmdb.org/t/p/w500/id15rr4VKQOrxBBBgMe7MfITzTT.jpg",
-    "releaseDate": "2026-11-26",
-    "mediaType": "tv",
-    "rating": "8.8",
-    "description": "为了变成一朵花，你愿意付出多大代价？\n\nSUNRISE 与 SHAFT 首度携手合作，\n\n呈现一部以反乌托邦未来为背景、映照当下现实的人性剧情作品。",
-    "link": null,
-    "tmdb_id": "326247",
-    "tmdb_site_id": "tv/326247",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "JP",
-      "US"
-    ],
-    "tmdb_source": "tmdb_api"
   },
   {
     "id": "312949",
@@ -224,22 +221,6 @@
     "link": "https://bgm.tv/subject/593863"
   },
   {
-    "id": "335194",
-    "type": "tmdb",
-    "title": "魔法★探险家",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/f5/6b/456078_jtjPi.jpg",
-    "releaseDate": "2026-10-03",
-    "mediaType": "tv",
-    "rating": "6.2",
-    "description": "13话 /  2026年10月3日 / 大橋一輝 / 入栖（株式会社KADOKAWA角川スニーカー文庫刊） / 木宮亮介",
-    "link": null,
-    "tmdb_id": "335194",
-    "tmdb_site_id": "tv/335194",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
     "id": "328010",
     "type": "tmdb",
     "title": "恶魔纹章",
@@ -256,6 +237,22 @@
       "JP"
     ],
     "tmdb_source": "tmdb_api"
+  },
+  {
+    "id": "335194",
+    "type": "tmdb",
+    "title": "魔法★探险家",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/f5/6b/456078_jtjPi.jpg",
+    "releaseDate": "2026-10-03",
+    "mediaType": "tv",
+    "rating": "6.2",
+    "description": "13话 /  2026年10月3日 / 大橋一輝 / 入栖（株式会社KADOKAWA角川スニーカー文庫刊） / 木宮亮介",
+    "link": null,
+    "tmdb_id": "335194",
+    "tmdb_site_id": "tv/335194",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "283428/season/1/episode/15",
@@ -312,7 +309,7 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/3e/fc/536270_51P45.jpg",
     "releaseDate": "2026-10-04",
     "mediaType": "tv",
-    "rating": "5.8",
+    "rating": "5.7",
     "description": "13话 /  2026年10月4日 / ながはまのりひこ / リュート（カドカワBOOKS刊） / 末岡正美、山本善弥",
     "link": null,
     "tmdb_id": "283692",
