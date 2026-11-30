@@ -48,6 +48,22 @@
     "tmdb_source": "bangumi_data"
   },
   {
+    "id": "326247",
+    "type": "tmdb",
+    "title": "愚者之夜",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/98/2b/661692_pb2g9.jpg",
+    "releaseDate": "2026-11-26",
+    "mediaType": "tv",
+    "rating": "7.2",
+    "description": "12话 /  2026年11月26日 / 湯川敦之 / 安田佳澄 (小学館「ビッグコミックスペリオール」連載中) / ロバート佐藤",
+    "link": null,
+    "tmdb_id": "326247",
+    "tmdb_site_id": "tv/326247",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
     "id": "313346",
     "type": "tmdb",
     "title": "被放逐的作弊赋予魔术师享受随心所欲的第二人生。",
@@ -93,22 +109,6 @@
     "link": null,
     "tmdb_id": "45790/season/6/episode/2",
     "tmdb_site_id": "tv/45790/season/6/episode/2",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "326247",
-    "type": "tmdb",
-    "title": "愚者之夜",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/98/2b/661692_pb2g9.jpg",
-    "releaseDate": "2026-11-26",
-    "mediaType": "tv",
-    "rating": "7.2",
-    "description": "12话 /  2026年11月26日 / 湯川敦之 / 安田佳澄 (小学館「ビッグコミックスペリオール」連載中) / ロバート佐藤",
-    "link": null,
-    "tmdb_id": "326247",
-    "tmdb_site_id": "tv/326247",
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
@@ -162,22 +162,6 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "105248",
-    "type": "tmdb",
-    "title": "赛博朋克：边缘行者 2",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/db/94/513878_5f77g.jpg",
-    "releaseDate": "2026-10-20",
-    "mediaType": "tv",
-    "rating": "5.5",
-    "description": "10话 /  2026年10月20日 / 五十嵐海 / CD Projekt（Cyberpunk 2077, set in a universe created by Mike Pondsmith） / 菅野一期",
-    "link": null,
-    "tmdb_id": "105248",
-    "tmdb_site_id": "tv/105248/season/2",
-    "tmdb_season_number": 2,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
     "id": "313068",
     "type": "tmdb",
     "title": "你好，我是受心上人所托来做恋爱药的魔女。",
@@ -190,6 +174,22 @@
     "tmdb_id": "313068",
     "tmdb_site_id": "tv/313068",
     "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
+    "id": "105248",
+    "type": "tmdb",
+    "title": "赛博朋克：边缘行者 2",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/db/94/513878_5f77g.jpg",
+    "releaseDate": "2026-10-20",
+    "mediaType": "tv",
+    "rating": "5.5",
+    "description": "10话 /  2026年10月20日 / 五十嵐海 / CD Projekt（Cyberpunk 2077, set in a universe created by Mike Pondsmith） / 菅野一期",
+    "link": null,
+    "tmdb_id": "105248",
+    "tmdb_site_id": "tv/105248/season/2",
+    "tmdb_season_number": 2,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
   },
@@ -210,15 +210,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "593863",
-    "type": "link",
-    "title": "罗小黑战记 学前篇",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/86/cd/593863_7u0XX.jpg",
-    "releaseDate": "2026-10-30",
-    "mediaType": "anime",
-    "rating": "7.8",
-    "description": "6话 /  2026年10月30日 / 呆尾(周达炜) / 小黄(黄黎婕)、小鳄鱼、毛獭、波波",
-    "link": "https://bgm.tv/subject/593863"
+    "id": "335194",
+    "type": "tmdb",
+    "title": "魔法★探险家",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/f5/6b/456078_jtjPi.jpg",
+    "releaseDate": "2026-10-03",
+    "mediaType": "tv",
+    "rating": "6.2",
+    "description": "13话 /  2026年10月3日 / 大橋一輝 / 入栖（株式会社KADOKAWA角川スニーカー文庫刊） / 木宮亮介",
+    "link": null,
+    "tmdb_id": "335194",
+    "tmdb_site_id": "tv/335194",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "328010",
@@ -239,20 +244,15 @@
     "tmdb_source": "tmdb_api"
   },
   {
-    "id": "335194",
-    "type": "tmdb",
-    "title": "魔法★探险家",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/f5/6b/456078_jtjPi.jpg",
-    "releaseDate": "2026-10-03",
-    "mediaType": "tv",
-    "rating": "6.2",
-    "description": "13话 /  2026年10月3日 / 大橋一輝 / 入栖（株式会社KADOKAWA角川スニーカー文庫刊） / 木宮亮介",
-    "link": null,
-    "tmdb_id": "335194",
-    "tmdb_site_id": "tv/335194",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
+    "id": "593863",
+    "type": "link",
+    "title": "罗小黑战记 学前篇",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/86/cd/593863_7u0XX.jpg",
+    "releaseDate": "2026-10-30",
+    "mediaType": "anime",
+    "rating": "7.8",
+    "description": "6话 /  2026年10月30日 / 呆尾(周达炜) / 小黄(黄黎婕)、小鳄鱼、毛獭、波波",
+    "link": "https://bgm.tv/subject/593863"
   },
   {
     "id": "283428/season/1/episode/15",

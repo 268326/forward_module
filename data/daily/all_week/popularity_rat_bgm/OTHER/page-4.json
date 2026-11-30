@@ -36,12 +36,12 @@
     "posterPath": "http://lain.bgm.tv/pic/cover/l/1c/b4/390200_Z9jPp.jpg",
     "releaseDate": "2026-10-05",
     "mediaType": "anime",
-    "rating": "3.6",
+    "rating": "3.9",
     "description": "[星期一]",
     "link": "http://bgm.tv/subject/390200",
     "bgm_id": "390200",
-    "bgm_score": 3.6,
-    "bgm_rating_total": 8,
+    "bgm_score": 3.9,
+    "bgm_rating_total": 9,
     "bgm_weekday_id": 1
   },
   {
@@ -135,6 +135,21 @@
     "bgm_weekday_id": 4
   },
   {
+    "id": "632061",
+    "type": "link",
+    "title": "决斗大师 LOST ～断罪的少年～",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/93/3c/632061_9qy7P.jpg",
+    "releaseDate": "2026-10-09",
+    "mediaType": "anime",
+    "rating": "7.0",
+    "description": "[星期五]",
+    "link": "http://bgm.tv/subject/632061",
+    "bgm_id": "632061",
+    "bgm_score": 7.0,
+    "bgm_rating_total": 3,
+    "bgm_weekday_id": 5
+  },
+  {
     "id": "698981",
     "type": "link",
     "title": "探险时光：支线任务 第二季",
@@ -193,21 +208,6 @@
     "bgm_score": 3.0,
     "bgm_rating_total": 2,
     "bgm_weekday_id": 4
-  },
-  {
-    "id": "632061",
-    "type": "link",
-    "title": "决斗大师 LOST ～断罪的少年～",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/93/3c/632061_9qy7P.jpg",
-    "releaseDate": "2026-10-09",
-    "mediaType": "anime",
-    "rating": "8.0",
-    "description": "[星期五]",
-    "link": "http://bgm.tv/subject/632061",
-    "bgm_id": "632061",
-    "bgm_score": 8.0,
-    "bgm_rating_total": 2,
-    "bgm_weekday_id": 5
   },
   {
     "id": "712500",
