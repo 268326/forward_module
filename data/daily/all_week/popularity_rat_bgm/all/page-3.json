@@ -261,7 +261,7 @@
     "link": "http://bgm.tv/subject/701782",
     "bgm_id": "701782",
     "bgm_score": 4.4,
-    "bgm_rating_total": 54,
+    "bgm_rating_total": 55,
     "bgm_weekday_id": 5
   },
   {
@@ -276,7 +276,7 @@
     "link": "http://bgm.tv/subject/507820",
     "bgm_id": "507820",
     "bgm_score": 7.0,
-    "bgm_rating_total": 53,
+    "bgm_rating_total": 54,
     "bgm_weekday_id": 6
   },
   {
@@ -311,7 +311,7 @@
     "link": null,
     "bgm_id": "702192",
     "bgm_score": 6.3,
-    "bgm_rating_total": 43,
+    "bgm_rating_total": 44,
     "bgm_weekday_id": 6,
     "tmdb_id": "231801",
     "tmdb_site_id": "tv/231801",
@@ -405,6 +405,21 @@
     "tmdb_source": "tmdb_api"
   },
   {
+    "id": "449346",
+    "type": "link",
+    "title": "大理寺日志 第三季",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/fc/d2/449346_0ql6W.jpg",
+    "releaseDate": "2026-10-15",
+    "mediaType": "anime",
+    "rating": "6.2",
+    "description": "[星期四]",
+    "link": "http://bgm.tv/subject/449346",
+    "bgm_id": "449346",
+    "bgm_score": 6.2,
+    "bgm_rating_total": 22,
+    "bgm_weekday_id": 4
+  },
+  {
     "id": "60761/season/4/episode/14",
     "type": "tmdb",
     "title": "钻石王牌 act2 第二季 第2部分",
@@ -423,21 +438,6 @@
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "449346",
-    "type": "link",
-    "title": "大理寺日志 第三季",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/fc/d2/449346_0ql6W.jpg",
-    "releaseDate": "2026-10-15",
-    "mediaType": "anime",
-    "rating": "6.2",
-    "description": "[星期四]",
-    "link": "http://bgm.tv/subject/449346",
-    "bgm_id": "449346",
-    "bgm_score": 6.2,
-    "bgm_rating_total": 20,
-    "bgm_weekday_id": 4
   },
   {
     "id": "538631",
