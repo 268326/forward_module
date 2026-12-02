@@ -32,6 +32,22 @@
     "tmdb_source": "bangumi_data"
   },
   {
+    "id": "326247",
+    "type": "tmdb",
+    "title": "愚者之夜",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/98/2b/661692_pb2g9.jpg",
+    "releaseDate": "2026-11-26",
+    "mediaType": "tv",
+    "rating": "7.2",
+    "description": "12话 /  2026年11月26日 / 湯川敦之 / 安田佳澄 (小学館「ビッグコミックスペリオール」連載中) / ロバート佐藤",
+    "link": null,
+    "tmdb_id": "326247",
+    "tmdb_site_id": "tv/326247",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
     "id": "312850",
     "type": "tmdb",
     "title": "乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录",
@@ -43,22 +59,6 @@
     "link": null,
     "tmdb_id": "312850",
     "tmdb_site_id": "tv/312850",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "326247",
-    "type": "tmdb",
-    "title": "愚者之夜",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/dc/ac/663129_e8E81.jpg",
-    "releaseDate": "2026-11-26",
-    "mediaType": "tv",
-    "rating": "7.2",
-    "description": "12话 /  2026年11月26日 / 湯川敦之 / 安田佳澄 (小学館「ビッグコミックスペリオール」連載中) / ロバート佐藤",
-    "link": null,
-    "tmdb_id": "326247",
-    "tmdb_site_id": "tv/326247",
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
@@ -146,22 +146,6 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "220542/season/1/episode/49",
-    "type": "tmdb",
-    "title": "药屋少女的呢喃 第三季",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/55/e2/568244_e64dA.jpg",
-    "releaseDate": "2026-10-02",
-    "mediaType": "tv",
-    "rating": "7.3",
-    "description": "12话 /  2026年10月2日 / 筆坂明規 / 日向夏（ヒーロー文庫／イマジカインフォス刊） / 中谷友紀子",
-    "link": null,
-    "tmdb_id": "220542/season/1/episode/49",
-    "tmdb_site_id": "tv/220542/season/1/episode/49",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
     "id": "313068",
     "type": "tmdb",
     "title": "你好，我是受心上人所托来做恋爱药的魔女。",
@@ -173,6 +157,22 @@
     "link": null,
     "tmdb_id": "313068",
     "tmdb_site_id": "tv/313068",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
+    "id": "220542/season/1/episode/49",
+    "type": "tmdb",
+    "title": "药屋少女的呢喃 第三季",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/55/e2/568244_e64dA.jpg",
+    "releaseDate": "2026-10-02",
+    "mediaType": "tv",
+    "rating": "7.3",
+    "description": "12话 /  2026年10月2日 / 筆坂明規 / 日向夏（ヒーロー文庫／イマジカインフォス刊） / 中谷友紀子",
+    "link": null,
+    "tmdb_id": "220542/season/1/episode/49",
+    "tmdb_site_id": "tv/220542/season/1/episode/49",
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
@@ -210,22 +210,6 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "335194",
-    "type": "tmdb",
-    "title": "魔法★探险家",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/f5/6b/456078_jtjPi.jpg",
-    "releaseDate": "2026-10-03",
-    "mediaType": "tv",
-    "rating": "6.2",
-    "description": "13话 /  2026年10月3日 / 大橋一輝 / 入栖（株式会社KADOKAWA角川スニーカー文庫刊） / 木宮亮介",
-    "link": null,
-    "tmdb_id": "335194",
-    "tmdb_site_id": "tv/335194",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
     "id": "328010",
     "type": "tmdb",
     "title": "恶魔纹章",
@@ -242,6 +226,22 @@
       "JP"
     ],
     "tmdb_source": "tmdb_api"
+  },
+  {
+    "id": "335194",
+    "type": "tmdb",
+    "title": "魔法★探险家",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/f5/6b/456078_jtjPi.jpg",
+    "releaseDate": "2026-10-03",
+    "mediaType": "tv",
+    "rating": "6.2",
+    "description": "13话 /  2026年10月3日 / 大橋一輝 / 入栖（株式会社KADOKAWA角川スニーカー文庫刊） / 木宮亮介",
+    "link": null,
+    "tmdb_id": "335194",
+    "tmdb_site_id": "tv/335194",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "283428/season/1/episode/15",

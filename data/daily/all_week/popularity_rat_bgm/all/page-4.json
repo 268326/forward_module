@@ -1,5 +1,20 @@
 [
   {
+    "id": "538631",
+    "type": "link",
+    "title": "降世神通：七个避风港 第一季",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/17/cc/538631_ll0LH.jpg",
+    "releaseDate": "2026-10-09",
+    "mediaType": "anime",
+    "rating": "6.5",
+    "description": "[星期五]",
+    "link": "http://bgm.tv/subject/538631",
+    "bgm_id": "538631",
+    "bgm_score": 6.5,
+    "bgm_rating_total": 18,
+    "bgm_weekday_id": 5
+  },
+  {
     "id": "715907",
     "type": "link",
     "title": "罗德岛学院",
@@ -13,21 +28,6 @@
     "bgm_score": 6.7,
     "bgm_rating_total": 18,
     "bgm_weekday_id": 7
-  },
-  {
-    "id": "707667",
-    "type": "link",
-    "title": "猫猫的呢喃 第三季",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/44/89/707667_JL0l8.jpg",
-    "releaseDate": "2026-10-05",
-    "mediaType": "anime",
-    "rating": "6.4",
-    "description": "[星期一]",
-    "link": "http://bgm.tv/subject/707667",
-    "bgm_id": "707667",
-    "bgm_score": 6.4,
-    "bgm_rating_total": 17,
-    "bgm_weekday_id": 1
   },
   {
     "id": "337290",
@@ -185,6 +185,21 @@
     "bgm_weekday_id": 6
   },
   {
+    "id": "717907",
+    "type": "link",
+    "title": "世界计划 缤纷舞台！ feat. 初音未来 6周年纪念曲『Emerald』2DMV",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/ac/b8/717907_zIFiJ.jpg",
+    "releaseDate": "2026-10-31",
+    "mediaType": "anime",
+    "rating": "4.8",
+    "description": "[星期六]",
+    "link": "http://bgm.tv/subject/717907",
+    "bgm_id": "717907",
+    "bgm_score": 4.8,
+    "bgm_rating_total": 4,
+    "bgm_weekday_id": 6
+  },
+  {
     "id": "716967",
     "type": "link",
     "title": "乱世千金倪亚‧利斯顿 迷你动画",
@@ -228,21 +243,6 @@
     "bgm_score": 7.0,
     "bgm_rating_total": 3,
     "bgm_weekday_id": 5
-  },
-  {
-    "id": "717907",
-    "type": "link",
-    "title": "世界计划 缤纷舞台！ feat. 初音未来 6周年纪念曲『Emerald』2DMV",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/ac/b8/717907_zIFiJ.jpg",
-    "releaseDate": "2026-10-31",
-    "mediaType": "anime",
-    "rating": "4.7",
-    "description": "[星期六]",
-    "link": "http://bgm.tv/subject/717907",
-    "bgm_id": "717907",
-    "bgm_score": 4.7,
-    "bgm_rating_total": 3,
-    "bgm_weekday_id": 6
   },
   {
     "id": "708612",
