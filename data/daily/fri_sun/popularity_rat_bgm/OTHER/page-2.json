@@ -71,7 +71,7 @@
     "link": null,
     "bgm_id": "596771",
     "bgm_score": 4.6,
-    "bgm_rating_total": 95,
+    "bgm_rating_total": 96,
     "bgm_weekday_id": 7,
     "tmdb_id": "303060",
     "tmdb_site_id": "tv/303060",
@@ -180,6 +180,21 @@
     "tmdb_source": "bangumi_data"
   },
   {
+    "id": "507820",
+    "type": "link",
+    "title": "大王饶命 第三季",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/32/ed/507820_nLOH8.jpg",
+    "releaseDate": "2026-10-03",
+    "mediaType": "anime",
+    "rating": "7.0",
+    "description": "[星期六]",
+    "link": "http://bgm.tv/subject/507820",
+    "bgm_id": "507820",
+    "bgm_score": 7.0,
+    "bgm_rating_total": 60,
+    "bgm_weekday_id": 6
+  },
+  {
     "id": "499474",
     "type": "link",
     "title": "东京复仇者 三天战争篇",
@@ -195,21 +210,6 @@
     "bgm_weekday_id": 5
   },
   {
-    "id": "507820",
-    "type": "link",
-    "title": "大王饶命 第三季",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/32/ed/507820_nLOH8.jpg",
-    "releaseDate": "2026-10-03",
-    "mediaType": "anime",
-    "rating": "7.0",
-    "description": "[星期六]",
-    "link": "http://bgm.tv/subject/507820",
-    "bgm_id": "507820",
-    "bgm_score": 7.0,
-    "bgm_rating_total": 58,
-    "bgm_weekday_id": 6
-  },
-  {
     "id": "701782",
     "type": "link",
     "title": "苍蓝传承 威尔什&amp;榭达",
@@ -221,7 +221,7 @@
     "link": "http://bgm.tv/subject/701782",
     "bgm_id": "701782",
     "bgm_score": 4.3,
-    "bgm_rating_total": 56,
+    "bgm_rating_total": 57,
     "bgm_weekday_id": 5
   },
   {
@@ -396,7 +396,7 @@
     "link": "http://bgm.tv/subject/563508",
     "bgm_id": "563508",
     "bgm_score": 4.3,
-    "bgm_rating_total": 11,
+    "bgm_rating_total": 12,
     "bgm_weekday_id": 5
   },
   {

@@ -26,7 +26,7 @@
     "link": null,
     "bgm_id": "537738",
     "bgm_score": 7.0,
-    "bgm_rating_total": 807,
+    "bgm_rating_total": 811,
     "bgm_weekday_id": 5,
     "tmdb_id": "284580",
     "tmdb_site_id": "tv/284580",
@@ -61,7 +61,7 @@
     "link": "http://bgm.tv/subject/563508",
     "bgm_id": "563508",
     "bgm_score": 4.3,
-    "bgm_rating_total": 11,
+    "bgm_rating_total": 12,
     "bgm_weekday_id": 5
   },
   {
@@ -76,7 +76,7 @@
     "link": null,
     "bgm_id": "568244",
     "bgm_score": 7.3,
-    "bgm_rating_total": 800,
+    "bgm_rating_total": 806,
     "bgm_weekday_id": 5,
     "tmdb_id": "220542/season/1/episode/49",
     "tmdb_site_id": "tv/220542/season/1/episode/49",
@@ -96,7 +96,7 @@
     "link": "http://bgm.tv/subject/593863",
     "bgm_id": "593863",
     "bgm_score": 7.8,
-    "bgm_rating_total": 158,
+    "bgm_rating_total": 216,
     "bgm_weekday_id": 5
   },
   {
@@ -166,7 +166,7 @@
     "link": null,
     "bgm_id": "657656",
     "bgm_score": 5.6,
-    "bgm_rating_total": 237,
+    "bgm_rating_total": 242,
     "bgm_weekday_id": 5,
     "tmdb_id": "324502",
     "tmdb_site_id": "tv/324502",
@@ -231,7 +231,7 @@
     "link": "http://bgm.tv/subject/701782",
     "bgm_id": "701782",
     "bgm_score": 4.3,
-    "bgm_rating_total": 56,
+    "bgm_rating_total": 57,
     "bgm_weekday_id": 5
   }
 ]

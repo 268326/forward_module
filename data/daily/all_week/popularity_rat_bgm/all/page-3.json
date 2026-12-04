@@ -31,7 +31,7 @@
     "link": null,
     "bgm_id": "596771",
     "bgm_score": 4.6,
-    "bgm_rating_total": 95,
+    "bgm_rating_total": 96,
     "bgm_weekday_id": 7,
     "tmdb_id": "303060",
     "tmdb_site_id": "tv/303060",
@@ -235,6 +235,21 @@
     "tmdb_source": "bangumi_data"
   },
   {
+    "id": "507820",
+    "type": "link",
+    "title": "大王饶命 第三季",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/32/ed/507820_nLOH8.jpg",
+    "releaseDate": "2026-10-03",
+    "mediaType": "anime",
+    "rating": "7.0",
+    "description": "[星期六]",
+    "link": "http://bgm.tv/subject/507820",
+    "bgm_id": "507820",
+    "bgm_score": 7.0,
+    "bgm_rating_total": 60,
+    "bgm_weekday_id": 6
+  },
+  {
     "id": "499474",
     "type": "link",
     "title": "东京复仇者 三天战争篇",
@@ -250,21 +265,6 @@
     "bgm_weekday_id": 5
   },
   {
-    "id": "507820",
-    "type": "link",
-    "title": "大王饶命 第三季",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/32/ed/507820_nLOH8.jpg",
-    "releaseDate": "2026-10-03",
-    "mediaType": "anime",
-    "rating": "7.0",
-    "description": "[星期六]",
-    "link": "http://bgm.tv/subject/507820",
-    "bgm_id": "507820",
-    "bgm_score": 7.0,
-    "bgm_rating_total": 58,
-    "bgm_weekday_id": 6
-  },
-  {
     "id": "701782",
     "type": "link",
     "title": "苍蓝传承 威尔什&amp;榭达",
@@ -276,7 +276,7 @@
     "link": "http://bgm.tv/subject/701782",
     "bgm_id": "701782",
     "bgm_score": 4.3,
-    "bgm_rating_total": 56,
+    "bgm_rating_total": 57,
     "bgm_weekday_id": 5
   },
   {
@@ -311,7 +311,7 @@
     "link": null,
     "bgm_id": "702192",
     "bgm_score": 6.3,
-    "bgm_rating_total": 46,
+    "bgm_rating_total": 48,
     "bgm_weekday_id": 6,
     "tmdb_id": "231801",
     "tmdb_site_id": "tv/231801",
@@ -411,12 +411,12 @@
     "posterPath": "http://lain.bgm.tv/pic/cover/l/fc/d2/449346_0ql6W.jpg",
     "releaseDate": "2026-10-15",
     "mediaType": "anime",
-    "rating": "6.2",
+    "rating": "6.1",
     "description": "[星期四]",
     "link": "http://bgm.tv/subject/449346",
     "bgm_id": "449346",
-    "bgm_score": 6.2,
-    "bgm_rating_total": 24,
+    "bgm_score": 6.1,
+    "bgm_rating_total": 25,
     "bgm_weekday_id": 4
   },
   {
@@ -446,11 +446,11 @@
     "posterPath": "http://lain.bgm.tv/pic/cover/l/44/89/707667_JL0l8.jpg",
     "releaseDate": "2026-10-05",
     "mediaType": "anime",
-    "rating": "6.4",
+    "rating": "6.3",
     "description": "[星期一]",
     "link": "http://bgm.tv/subject/707667",
     "bgm_id": "707667",
-    "bgm_score": 6.4,
+    "bgm_score": 6.3,
     "bgm_rating_total": 19,
     "bgm_weekday_id": 1
   }
