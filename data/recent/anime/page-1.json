@@ -104,7 +104,7 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/ab/4f/639938_2JKQ7.jpg",
     "releaseDate": "2026-09-25",
     "mediaType": "tv",
-    "rating": "7.4",
+    "rating": "7.3",
     "description": "11话 /  2026年9月25日 / 木村泰大・髙橋秀弥 / 荒木飛呂彦（集英社ジャンプ コミックス刊） / 津曲大介",
     "link": null,
     "tmdb_id": "45790/season/6/episode/2",
@@ -194,22 +194,6 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "105248",
-    "type": "tmdb",
-    "title": "赛博朋克：边缘行者 2",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/db/94/513878_5f77g.jpg",
-    "releaseDate": "2026-10-20",
-    "mediaType": "tv",
-    "rating": "5.5",
-    "description": "10话 /  2026年10月20日 / 五十嵐海 / CD Projekt（Cyberpunk 2077, set in a universe created by Mike Pondsmith） / 菅野一期",
-    "link": null,
-    "tmdb_id": "105248",
-    "tmdb_site_id": "tv/105248/season/2",
-    "tmdb_season_number": 2,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
     "id": "328010",
     "type": "tmdb",
     "title": "恶魔纹章",
@@ -226,6 +210,22 @@
       "JP"
     ],
     "tmdb_source": "tmdb_api"
+  },
+  {
+    "id": "105248",
+    "type": "tmdb",
+    "title": "赛博朋克：边缘行者 2",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/db/94/513878_5f77g.jpg",
+    "releaseDate": "2026-10-20",
+    "mediaType": "tv",
+    "rating": "5.5",
+    "description": "10话 /  2026年10月20日 / 五十嵐海 / CD Projekt（Cyberpunk 2077, set in a universe created by Mike Pondsmith） / 菅野一期",
+    "link": null,
+    "tmdb_id": "105248",
+    "tmdb_site_id": "tv/105248/season/2",
+    "tmdb_season_number": 2,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "335194",
