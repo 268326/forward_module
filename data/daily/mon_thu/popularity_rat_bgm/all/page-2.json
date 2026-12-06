@@ -71,7 +71,7 @@
     "link": "http://bgm.tv/subject/449346",
     "bgm_id": "449346",
     "bgm_score": 6.1,
-    "bgm_rating_total": 25,
+    "bgm_rating_total": 28,
     "bgm_weekday_id": 4
   },
   {
@@ -105,6 +105,21 @@
     "bgm_weekday_id": 1
   },
   {
+    "id": "573707",
+    "type": "link",
+    "title": "极恶老大 第三季",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/37/37/573707_EjKKu.jpg",
+    "releaseDate": "2026-10-14",
+    "mediaType": "anime",
+    "rating": "4.0",
+    "description": "[星期三]",
+    "link": "http://bgm.tv/subject/573707",
+    "bgm_id": "573707",
+    "bgm_score": 4.0,
+    "bgm_rating_total": 5,
+    "bgm_weekday_id": 3
+  },
+  {
     "id": "705980",
     "type": "link",
     "title": "熊出没之神奇宝物 第二季",
@@ -133,21 +148,6 @@
     "bgm_score": 5.3,
     "bgm_rating_total": 4,
     "bgm_weekday_id": 1
-  },
-  {
-    "id": "573707",
-    "type": "link",
-    "title": "极恶老大 第三季",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/37/37/573707_EjKKu.jpg",
-    "releaseDate": "2026-10-14",
-    "mediaType": "anime",
-    "rating": "3.3",
-    "description": "[星期三]",
-    "link": "http://bgm.tv/subject/573707",
-    "bgm_id": "573707",
-    "bgm_score": 3.3,
-    "bgm_rating_total": 4,
-    "bgm_weekday_id": 3
   },
   {
     "id": "716967",

@@ -60,6 +60,21 @@
     "bgm_weekday_id": 7
   },
   {
+    "id": "573707",
+    "type": "link",
+    "title": "极恶老大 第三季",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/37/37/573707_EjKKu.jpg",
+    "releaseDate": "2026-10-14",
+    "mediaType": "anime",
+    "rating": "4.0",
+    "description": "[星期三]",
+    "link": "http://bgm.tv/subject/573707",
+    "bgm_id": "573707",
+    "bgm_score": 4.0,
+    "bgm_rating_total": 5,
+    "bgm_weekday_id": 3
+  },
+  {
     "id": "705980",
     "type": "link",
     "title": "熊出没之神奇宝物 第二季",
@@ -88,21 +103,6 @@
     "bgm_score": 5.3,
     "bgm_rating_total": 4,
     "bgm_weekday_id": 1
-  },
-  {
-    "id": "573707",
-    "type": "link",
-    "title": "极恶老大 第三季",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/37/37/573707_EjKKu.jpg",
-    "releaseDate": "2026-10-14",
-    "mediaType": "anime",
-    "rating": "3.3",
-    "description": "[星期三]",
-    "link": "http://bgm.tv/subject/573707",
-    "bgm_id": "573707",
-    "bgm_score": 3.3,
-    "bgm_rating_total": 4,
-    "bgm_weekday_id": 3
   },
   {
     "id": "665014",
@@ -180,6 +180,21 @@
     "bgm_weekday_id": 5
   },
   {
+    "id": "712500",
+    "type": "link",
+    "title": "万圣街 特别篇 古堡的秘密",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/bb/77/712500_Ene6m.jpg",
+    "releaseDate": "2026-10-31",
+    "mediaType": "anime",
+    "rating": "5.7",
+    "description": "[星期六]",
+    "link": "http://bgm.tv/subject/712500",
+    "bgm_id": "712500",
+    "bgm_score": 5.7,
+    "bgm_rating_total": 3,
+    "bgm_weekday_id": 6
+  },
+  {
     "id": "708612",
     "type": "link",
     "title": "黑暗召唤师在地下恋爱中 迷你动画剧场",
@@ -223,21 +238,6 @@
     "bgm_score": 3.0,
     "bgm_rating_total": 2,
     "bgm_weekday_id": 4
-  },
-  {
-    "id": "712500",
-    "type": "link",
-    "title": "万圣街 特别篇 古堡的秘密",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/bb/77/712500_Ene6m.jpg",
-    "releaseDate": "2026-10-31",
-    "mediaType": "anime",
-    "rating": "5.5",
-    "description": "[星期六]",
-    "link": "http://bgm.tv/subject/712500",
-    "bgm_id": "712500",
-    "bgm_score": 5.5,
-    "bgm_rating_total": 2,
-    "bgm_weekday_id": 6
   },
   {
     "id": "716251",
