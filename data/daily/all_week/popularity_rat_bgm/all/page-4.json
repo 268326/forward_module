@@ -170,6 +170,21 @@
     "bgm_weekday_id": 1
   },
   {
+    "id": "632061",
+    "type": "link",
+    "title": "决斗大师 LOST ～断罪的少年～",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/93/3c/632061_9qy7P.jpg",
+    "releaseDate": "2026-10-09",
+    "mediaType": "anime",
+    "rating": "6.3",
+    "description": "[星期五]",
+    "link": "http://bgm.tv/subject/632061",
+    "bgm_id": "632061",
+    "bgm_score": 6.3,
+    "bgm_rating_total": 4,
+    "bgm_weekday_id": 5
+  },
+  {
     "id": "665014",
     "type": "link",
     "title": "黑暗学院 第二季",
@@ -213,21 +228,6 @@
     "bgm_score": 6.0,
     "bgm_rating_total": 3,
     "bgm_weekday_id": 4
-  },
-  {
-    "id": "632061",
-    "type": "link",
-    "title": "决斗大师 LOST ～断罪的少年～",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/93/3c/632061_9qy7P.jpg",
-    "releaseDate": "2026-10-09",
-    "mediaType": "anime",
-    "rating": "7.0",
-    "description": "[星期五]",
-    "link": "http://bgm.tv/subject/632061",
-    "bgm_id": "632061",
-    "bgm_score": 7.0,
-    "bgm_rating_total": 3,
-    "bgm_weekday_id": 5
   },
   {
     "id": "698981",
