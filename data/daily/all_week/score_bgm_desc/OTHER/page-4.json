@@ -11,7 +11,7 @@
     "link": null,
     "bgm_id": "621108",
     "bgm_score": 5.1,
-    "bgm_rating_total": 175,
+    "bgm_rating_total": 176,
     "bgm_weekday_id": 5,
     "tmdb_id": "320909",
     "tmdb_site_id": "tv/320909",
@@ -166,7 +166,7 @@
     "link": null,
     "bgm_id": "505550",
     "bgm_score": 4.7,
-    "bgm_rating_total": 169,
+    "bgm_rating_total": 170,
     "bgm_weekday_id": 2,
     "tmdb_id": "306565",
     "tmdb_site_id": "tv/306565",
@@ -226,7 +226,7 @@
     "link": null,
     "bgm_id": "596771",
     "bgm_score": 4.6,
-    "bgm_rating_total": 100,
+    "bgm_rating_total": 101,
     "bgm_weekday_id": 7,
     "tmdb_id": "303060",
     "tmdb_site_id": "tv/303060",
@@ -270,6 +270,21 @@
     "bgm_weekday_id": 5
   },
   {
+    "id": "573707",
+    "type": "link",
+    "title": "极恶老大 第三季",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/37/37/573707_EjKKu.jpg",
+    "releaseDate": "2026-10-14",
+    "mediaType": "anime",
+    "rating": "4.2",
+    "description": "[星期三]",
+    "link": "http://bgm.tv/subject/573707",
+    "bgm_id": "573707",
+    "bgm_score": 4.2,
+    "bgm_rating_total": 6,
+    "bgm_weekday_id": 3
+  },
+  {
     "id": "307903",
     "type": "tmdb",
     "title": "恐怖收集者",
@@ -301,7 +316,7 @@
     "link": "http://bgm.tv/subject/701782",
     "bgm_id": "701782",
     "bgm_score": 4.1,
-    "bgm_rating_total": 66,
+    "bgm_rating_total": 67,
     "bgm_weekday_id": 5
   },
   {
@@ -323,21 +338,6 @@
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "573707",
-    "type": "link",
-    "title": "极恶老大 第三季",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/37/37/573707_EjKKu.jpg",
-    "releaseDate": "2026-10-14",
-    "mediaType": "anime",
-    "rating": "4.0",
-    "description": "[星期三]",
-    "link": "http://bgm.tv/subject/573707",
-    "bgm_id": "573707",
-    "bgm_score": 4.0,
-    "bgm_rating_total": 5,
-    "bgm_weekday_id": 3
   },
   {
     "id": "733809",
