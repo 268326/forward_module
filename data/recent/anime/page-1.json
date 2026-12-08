@@ -114,6 +114,22 @@
     "tmdb_source": "bangumi_data"
   },
   {
+    "id": "321518",
+    "type": "tmdb",
+    "title": "世界最强的魔女，就此开始",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/89/fc/646154_uQi81.jpg",
+    "releaseDate": "2026-10-07",
+    "mediaType": "tv",
+    "rating": "6.5",
+    "description": "12话 /  2026年10月7日 / 古田丈司 / 坂木持丸（SQEXノベル/スクウェア・エニックス刊）；戸賀環（講談社「月マガ基地」連載） / 森本由布希",
+    "link": null,
+    "tmdb_id": "321518",
+    "tmdb_site_id": "tv/321518",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
     "id": "284580",
     "type": "tmdb",
     "title": "某暗部的少女共栖",
@@ -130,17 +146,17 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "321518",
+    "id": "313068",
     "type": "tmdb",
-    "title": "世界最强的魔女，就此开始",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/89/fc/646154_uQi81.jpg",
-    "releaseDate": "2026-10-07",
+    "title": "你好，我是受心上人所托来做恋爱药的魔女。",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/73/99/624923_4u99L.jpg",
+    "releaseDate": "2026-10-05",
     "mediaType": "tv",
-    "rating": "6.4",
-    "description": "12话 /  2026年10月7日 / 古田丈司 / 坂木持丸（SQEXノベル/スクウェア・エニックス刊）；戸賀環（講談社「月マガ基地」連載） / 森本由布希",
+    "rating": "6.7",
+    "description": "12话 /  2026年10月5日 / 草川啓造 / 六つ花えいこ / 石川雅一",
     "link": null,
-    "tmdb_id": "321518",
-    "tmdb_site_id": "tv/321518",
+    "tmdb_id": "313068",
+    "tmdb_site_id": "tv/313068",
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
@@ -157,22 +173,6 @@
     "link": null,
     "tmdb_id": "220542/season/1/episode/49",
     "tmdb_site_id": "tv/220542/season/1/episode/49",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "313068",
-    "type": "tmdb",
-    "title": "你好，我是受心上人所托来做恋爱药的魔女。",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/73/99/624923_4u99L.jpg",
-    "releaseDate": "2026-10-05",
-    "mediaType": "tv",
-    "rating": "6.7",
-    "description": "12话 /  2026年10月5日 / 草川啓造 / 六つ花えいこ / 石川雅一",
-    "link": null,
-    "tmdb_id": "313068",
-    "tmdb_site_id": "tv/313068",
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
@@ -226,24 +226,6 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "328010",
-    "type": "tmdb",
-    "title": "恶魔纹章",
-    "posterPath": "https://image.tmdb.org/t/p/w500/69KzrOgunPvoQ80uj83DLxVMPBl.jpg",
-    "releaseDate": "2026-11-06",
-    "mediaType": "tv",
-    "rating": "8.0",
-    "description": "“哥哥，这里是现实啊！”\n\n　　雪花小学六年级一班的芦原佑马，在游玩世界第一款 VRMMORPG《Actual Magic》时，踏入了游戏与现实融合的“新世界”。正当佑马因无法理解现状而陷入混乱时，班级第一美少女绵卷澄香出现在他面前。但她的容貌已发生近乎悲剧性的异变——那副姿态，简直只能让人联想到游戏里的“怪物”……\n\n　　“这既是游戏，亦是现实。”",
-    "link": null,
-    "tmdb_id": "328010",
-    "tmdb_site_id": "tv/328010",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "JP"
-    ],
-    "tmdb_source": "tmdb_api"
-  },
-  {
     "id": "283428/season/1/episode/15",
     "type": "tmdb",
     "title": "冰之城墙 第二季",
@@ -269,6 +251,24 @@
     "rating": "7.7",
     "description": "6话 /  2026年10月30日 / 呆尾(周达炜) / 小黄(黄黎婕)、小鳄鱼、毛獭、波波",
     "link": "https://bgm.tv/subject/593863"
+  },
+  {
+    "id": "328010",
+    "type": "tmdb",
+    "title": "恶魔纹章",
+    "posterPath": "https://image.tmdb.org/t/p/w500/69KzrOgunPvoQ80uj83DLxVMPBl.jpg",
+    "releaseDate": "2026-11-06",
+    "mediaType": "tv",
+    "rating": "8.0",
+    "description": "“哥哥，这里是现实啊！”\n\n　　雪花小学六年级一班的芦原佑马，在游玩世界第一款 VRMMORPG《Actual Magic》时，踏入了游戏与现实融合的“新世界”。正当佑马因无法理解现状而陷入混乱时，班级第一美少女绵卷澄香出现在他面前。但她的容貌已发生近乎悲剧性的异变——那副姿态，简直只能让人联想到游戏里的“怪物”……\n\n　　“这既是游戏，亦是现实。”",
+    "link": null,
+    "tmdb_id": "328010",
+    "tmdb_site_id": "tv/328010",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [
+      "JP"
+    ],
+    "tmdb_source": "tmdb_api"
   },
   {
     "id": "334504",
@@ -319,22 +319,6 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "305313",
-    "type": "tmdb",
-    "title": "罗梅莉亚战记",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/dc/f7/511936_XDkXO.jpg",
-    "releaseDate": "2026-10-05",
-    "mediaType": "tv",
-    "rating": "6.4",
-    "description": "12话 /  2026年10月5日 / 有山リョウ（小学館「ガガガブックス」刊）；漫画：上戸亮（マッグガーデン「BLADEコミックス」刊） / 齊藤佳子·大髙雄太",
-    "link": null,
-    "tmdb_id": "305313",
-    "tmdb_site_id": "tv/305313",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
     "id": "278043/season/1/episode/13",
     "type": "tmdb",
     "title": "相反的你和我 第二季",
@@ -351,18 +335,34 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "134667",
+    "id": "305313",
     "type": "tmdb",
-    "title": "转生就是剑 第二季",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/ee/ed/412008_2PmNb.jpg",
-    "releaseDate": "2026-10-07",
+    "title": "罗梅莉亚战记",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/dc/f7/511936_XDkXO.jpg",
+    "releaseDate": "2026-10-05",
     "mediaType": "tv",
-    "rating": "6.6",
-    "description": "12话 /  2026年10月7日 / 石平信司 / 棚架ユウ（GCノベルズ『転生したら剣でした』／マイクロマガジン社刊） / 齋藤温子",
+    "rating": "6.4",
+    "description": "12话 /  2026年10月5日 / 有山リョウ（小学館「ガガガブックス」刊）；漫画：上戸亮（マッグガーデン「BLADEコミックス」刊） / 齊藤佳子·大髙雄太",
     "link": null,
-    "tmdb_id": "134667",
-    "tmdb_site_id": "tv/134667/season/2",
-    "tmdb_season_number": 2,
+    "tmdb_id": "305313",
+    "tmdb_site_id": "tv/305313",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
+    "id": "278043",
+    "type": "tmdb",
+    "title": "相反的你和我",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/71/50/525565_OxOv7.jpg",
+    "releaseDate": "2026-01-11",
+    "mediaType": "tv",
+    "rating": "7.7",
+    "description": "12话 /  2026年1月11日 / 長友孝和 / 阿賀沢紅茶（集英社 ジャンプ コミックス刊） / みやこまこ",
+    "link": null,
+    "tmdb_id": "278043",
+    "tmdb_site_id": "tv/278043",
+    "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
   },
