@@ -41,7 +41,7 @@
     "link": null,
     "bgm_id": "638081",
     "bgm_score": 4.8,
-    "bgm_rating_total": 17,
+    "bgm_rating_total": 18,
     "bgm_weekday_id": 7,
     "tmdb_id": "337290",
     "tmdb_site_id": "tv/337290",
@@ -140,6 +140,21 @@
     "bgm_weekday_id": 3
   },
   {
+    "id": "632061",
+    "type": "link",
+    "title": "决斗大师 LOST ～断罪的少年～",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/93/3c/632061_9qy7P.jpg",
+    "releaseDate": "2026-10-09",
+    "mediaType": "anime",
+    "rating": "6.5",
+    "description": "[星期五]",
+    "link": "http://bgm.tv/subject/632061",
+    "bgm_id": "632061",
+    "bgm_score": 6.5,
+    "bgm_rating_total": 6,
+    "bgm_weekday_id": 5
+  },
+  {
     "id": "705980",
     "type": "link",
     "title": "熊出没之神奇宝物 第二季",
@@ -153,21 +168,6 @@
     "bgm_score": 7.2,
     "bgm_rating_total": 5,
     "bgm_weekday_id": 4
-  },
-  {
-    "id": "632061",
-    "type": "link",
-    "title": "决斗大师 LOST ～断罪的少年～",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/93/3c/632061_9qy7P.jpg",
-    "releaseDate": "2026-10-09",
-    "mediaType": "anime",
-    "rating": "6.8",
-    "description": "[星期五]",
-    "link": "http://bgm.tv/subject/632061",
-    "bgm_id": "632061",
-    "bgm_score": 6.8,
-    "bgm_rating_total": 5,
-    "bgm_weekday_id": 5
   },
   {
     "id": "665014",
@@ -305,6 +305,26 @@
     "bgm_weekday_id": 4
   },
   {
+    "id": "337195",
+    "type": "tmdb",
+    "title": "しろたん",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/62/0c/637206_BoQXi.jpg",
+    "releaseDate": "2026-10-03",
+    "mediaType": "tv",
+    "rating": "4.5",
+    "description": "[星期六]",
+    "link": null,
+    "bgm_id": "637206",
+    "bgm_score": 4.5,
+    "bgm_rating_total": 2,
+    "bgm_weekday_id": 6,
+    "tmdb_id": "337195",
+    "tmdb_site_id": "tv/337195",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
     "id": "716251",
     "type": "link",
     "title": "【活動記録】間章 Dream Interlude「陽ノ下に咲く蓮」（蓮ノ空女学院スクールアイドルクラブ）",
@@ -353,20 +373,5 @@
     "bgm_score": 6.0,
     "bgm_rating_total": 1,
     "bgm_weekday_id": 1
-  },
-  {
-    "id": "704737",
-    "type": "link",
-    "title": "シルバニアファミリー フレアのカラフル・エブリデイ",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/7d/06/704737_iWzS7.jpg",
-    "releaseDate": "2026-10-01",
-    "mediaType": "anime",
-    "rating": "5.0",
-    "description": "[星期四]",
-    "link": "http://bgm.tv/subject/704737",
-    "bgm_id": "704737",
-    "bgm_score": 5.0,
-    "bgm_rating_total": 1,
-    "bgm_weekday_id": 4
   }
 ]

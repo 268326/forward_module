@@ -1,5 +1,20 @@
 [
   {
+    "id": "704737",
+    "type": "link",
+    "title": "シルバニアファミリー フレアのカラフル・エブリデイ",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/7d/06/704737_iWzS7.jpg",
+    "releaseDate": "2026-10-01",
+    "mediaType": "anime",
+    "rating": "5.0",
+    "description": "[星期四]",
+    "link": "http://bgm.tv/subject/704737",
+    "bgm_id": "704737",
+    "bgm_score": 5.0,
+    "bgm_rating_total": 1,
+    "bgm_weekday_id": 4
+  },
+  {
     "id": "701310",
     "type": "link",
     "title": "格林姐妹大冒险 第二季",
@@ -15,24 +30,19 @@
     "bgm_weekday_id": 5
   },
   {
-    "id": "337195",
-    "type": "tmdb",
-    "title": "しろたん",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/62/0c/637206_BoQXi.jpg",
+    "id": "694622",
+    "type": "link",
+    "title": "ねずみくんのチョッキ 第2期",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/fe/1b/694622_NhQb3.jpg",
     "releaseDate": "2026-10-03",
-    "mediaType": "tv",
-    "rating": "3.0",
+    "mediaType": "anime",
+    "rating": "6.0",
     "description": "[星期六]",
-    "link": null,
-    "bgm_id": "637206",
-    "bgm_score": 3.0,
+    "link": "http://bgm.tv/subject/694622",
+    "bgm_id": "694622",
+    "bgm_score": 6.0,
     "bgm_rating_total": 1,
-    "bgm_weekday_id": 6,
-    "tmdb_id": "337195",
-    "tmdb_site_id": "tv/337195",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
+    "bgm_weekday_id": 6
   },
   {
     "id": "733809",
@@ -251,21 +261,6 @@
     "description": "[星期六]",
     "link": "http://bgm.tv/subject/654678",
     "bgm_id": "654678",
-    "bgm_score": 0,
-    "bgm_rating_total": 0,
-    "bgm_weekday_id": 6
-  },
-  {
-    "id": "694622",
-    "type": "link",
-    "title": "ねずみくんのチョッキ 第2期",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/fe/1b/694622_NhQb3.jpg",
-    "releaseDate": "2026-10-03",
-    "mediaType": "anime",
-    "rating": "N/A",
-    "description": "[星期六]",
-    "link": "http://bgm.tv/subject/694622",
-    "bgm_id": "694622",
     "bgm_score": 0,
     "bgm_rating_total": 0,
     "bgm_weekday_id": 6
