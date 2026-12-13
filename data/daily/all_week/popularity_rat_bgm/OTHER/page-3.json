@@ -31,7 +31,7 @@
     "link": null,
     "bgm_id": "502123",
     "bgm_score": 6.1,
-    "bgm_rating_total": 91,
+    "bgm_rating_total": 92,
     "bgm_weekday_id": 3,
     "tmdb_id": "303272",
     "tmdb_site_id": "tv/303272",
@@ -91,7 +91,7 @@
     "link": "http://bgm.tv/subject/701782",
     "bgm_id": "701782",
     "bgm_score": 4.0,
-    "bgm_rating_total": 82,
+    "bgm_rating_total": 83,
     "bgm_weekday_id": 5
   },
   {
@@ -115,6 +115,26 @@
     "tmdb_source": "bangumi_data"
   },
   {
+    "id": "324326",
+    "type": "tmdb",
+    "title": "七叶树王国的七名骑士",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/ed/4a/657084_PZj4J.jpg",
+    "releaseDate": "2026-10-03",
+    "mediaType": "tv",
+    "rating": "5.7",
+    "description": "[星期六]",
+    "link": null,
+    "bgm_id": "657084",
+    "bgm_score": 5.7,
+    "bgm_rating_total": 75,
+    "bgm_weekday_id": 6,
+    "tmdb_id": "324326",
+    "tmdb_site_id": "tv/324326",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
     "id": "577237",
     "type": "link",
     "title": "仙逆剧场版 弑仙之战",
@@ -128,26 +148,6 @@
     "bgm_score": 6.0,
     "bgm_rating_total": 74,
     "bgm_weekday_id": 4
-  },
-  {
-    "id": "324326",
-    "type": "tmdb",
-    "title": "七叶树王国的七名骑士",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/ed/4a/657084_PZj4J.jpg",
-    "releaseDate": "2026-10-03",
-    "mediaType": "tv",
-    "rating": "5.7",
-    "description": "[星期六]",
-    "link": null,
-    "bgm_id": "657084",
-    "bgm_score": 5.7,
-    "bgm_rating_total": 74,
-    "bgm_weekday_id": 6,
-    "tmdb_id": "324326",
-    "tmdb_site_id": "tv/324326",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
   },
   {
     "id": "308977",
@@ -331,7 +331,7 @@
     "link": "http://bgm.tv/subject/449346",
     "bgm_id": "449346",
     "bgm_score": 6.2,
-    "bgm_rating_total": 31,
+    "bgm_rating_total": 32,
     "bgm_weekday_id": 4
   },
   {
@@ -355,6 +355,21 @@
     "tmdb_source": "bangumi_data"
   },
   {
+    "id": "707667",
+    "type": "link",
+    "title": "猫猫的呢喃 第三季",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/44/89/707667_JL0l8.jpg",
+    "releaseDate": "2026-10-05",
+    "mediaType": "anime",
+    "rating": "6.3",
+    "description": "[星期一]",
+    "link": "http://bgm.tv/subject/707667",
+    "bgm_id": "707667",
+    "bgm_score": 6.3,
+    "bgm_rating_total": 20,
+    "bgm_weekday_id": 1
+  },
+  {
     "id": "715907",
     "type": "link",
     "title": "罗德岛学院",
@@ -370,21 +385,6 @@
     "bgm_weekday_id": 7
   },
   {
-    "id": "707667",
-    "type": "link",
-    "title": "猫猫的呢喃 第三季",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/44/89/707667_JL0l8.jpg",
-    "releaseDate": "2026-10-05",
-    "mediaType": "anime",
-    "rating": "6.3",
-    "description": "[星期一]",
-    "link": "http://bgm.tv/subject/707667",
-    "bgm_id": "707667",
-    "bgm_score": 6.3,
-    "bgm_rating_total": 19,
-    "bgm_weekday_id": 1
-  },
-  {
     "id": "538631",
     "type": "link",
     "title": "降世神通：七个避风港 第一季",
@@ -396,7 +396,7 @@
     "link": "http://bgm.tv/subject/538631",
     "bgm_id": "538631",
     "bgm_score": 6.5,
-    "bgm_rating_total": 18,
+    "bgm_rating_total": 19,
     "bgm_weekday_id": 5
   },
   {

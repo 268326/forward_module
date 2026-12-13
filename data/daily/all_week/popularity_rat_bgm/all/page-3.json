@@ -71,7 +71,7 @@
     "link": null,
     "bgm_id": "502123",
     "bgm_score": 6.1,
-    "bgm_rating_total": 91,
+    "bgm_rating_total": 92,
     "bgm_weekday_id": 3,
     "tmdb_id": "303272",
     "tmdb_site_id": "tv/303272",
@@ -131,7 +131,7 @@
     "link": "http://bgm.tv/subject/701782",
     "bgm_id": "701782",
     "bgm_score": 4.0,
-    "bgm_rating_total": 82,
+    "bgm_rating_total": 83,
     "bgm_weekday_id": 5
   },
   {
@@ -155,6 +155,26 @@
     "tmdb_source": "bangumi_data"
   },
   {
+    "id": "324326",
+    "type": "tmdb",
+    "title": "七叶树王国的七名骑士",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/ed/4a/657084_PZj4J.jpg",
+    "releaseDate": "2026-10-03",
+    "mediaType": "tv",
+    "rating": "5.7",
+    "description": "[星期六]",
+    "link": null,
+    "bgm_id": "657084",
+    "bgm_score": 5.7,
+    "bgm_rating_total": 75,
+    "bgm_weekday_id": 6,
+    "tmdb_id": "324326",
+    "tmdb_site_id": "tv/324326",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
     "id": "577237",
     "type": "link",
     "title": "仙逆剧场版 弑仙之战",
@@ -168,26 +188,6 @@
     "bgm_score": 6.0,
     "bgm_rating_total": 74,
     "bgm_weekday_id": 4
-  },
-  {
-    "id": "324326",
-    "type": "tmdb",
-    "title": "七叶树王国的七名骑士",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/ed/4a/657084_PZj4J.jpg",
-    "releaseDate": "2026-10-03",
-    "mediaType": "tv",
-    "rating": "5.7",
-    "description": "[星期六]",
-    "link": null,
-    "bgm_id": "657084",
-    "bgm_score": 5.7,
-    "bgm_rating_total": 74,
-    "bgm_weekday_id": 6,
-    "tmdb_id": "324326",
-    "tmdb_site_id": "tv/324326",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
   },
   {
     "id": "308977",
@@ -393,7 +393,7 @@
     "link": "http://bgm.tv/subject/449346",
     "bgm_id": "449346",
     "bgm_score": 6.2,
-    "bgm_rating_total": 31,
+    "bgm_rating_total": 32,
     "bgm_weekday_id": 4
   },
   {
@@ -407,8 +407,8 @@
     "description": "自从母亲在一场火灾中丧生后，特伦斯就把自己封闭在一个没有情感的世界里。他麻木地过着每天的青少年生活……只有一个例外！仅仅是看到火焰的景象，就会让他陷入恐惧的世界，唤醒他噩梦般的记忆——因为每次入睡，他都会无助地重温那场悲剧，从而重新点燃他的恐火症。直到有一天晚上他再也无法忍受，停止了逃离那恶魔般的火焰。他几乎不知道，通过这样做，他克服了最大的恐惧，成为了一名旅行者：一种非常特殊的梦者，能够探索梦境之地——那个由人类的梦想……和噩梦所诞生的维度！",
     "link": null,
     "bgm_id": "559080",
-    "bgm_score": 6.1,
-    "bgm_rating_total": 30,
+    "bgm_score": 6.0,
+    "bgm_rating_total": 32,
     "bgm_weekday_id": 6,
     "tmdb_id": "204084",
     "tmdb_site_id": "tv/204084",
@@ -440,18 +440,18 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "715907",
+    "id": "707667",
     "type": "link",
-    "title": "罗德岛学院",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/b4/fc/715907_1Llil.jpg",
-    "releaseDate": "2026-10-25",
+    "title": "猫猫的呢喃 第三季",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/44/89/707667_JL0l8.jpg",
+    "releaseDate": "2026-10-05",
     "mediaType": "anime",
-    "rating": "6.8",
-    "description": "[星期日]",
-    "link": "http://bgm.tv/subject/715907",
-    "bgm_id": "715907",
-    "bgm_score": 6.8,
+    "rating": "6.3",
+    "description": "[星期一]",
+    "link": "http://bgm.tv/subject/707667",
+    "bgm_id": "707667",
+    "bgm_score": 6.3,
     "bgm_rating_total": 20,
-    "bgm_weekday_id": 7
+    "bgm_weekday_id": 1
   }
 ]

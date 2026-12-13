@@ -1,18 +1,18 @@
 [
   {
-    "id": "707667",
+    "id": "715907",
     "type": "link",
-    "title": "猫猫的呢喃 第三季",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/44/89/707667_JL0l8.jpg",
-    "releaseDate": "2026-10-05",
+    "title": "罗德岛学院",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/b4/fc/715907_1Llil.jpg",
+    "releaseDate": "2026-10-25",
     "mediaType": "anime",
-    "rating": "6.3",
-    "description": "[星期一]",
-    "link": "http://bgm.tv/subject/707667",
-    "bgm_id": "707667",
-    "bgm_score": 6.3,
-    "bgm_rating_total": 19,
-    "bgm_weekday_id": 1
+    "rating": "6.8",
+    "description": "[星期日]",
+    "link": "http://bgm.tv/subject/715907",
+    "bgm_id": "715907",
+    "bgm_score": 6.8,
+    "bgm_rating_total": 20,
+    "bgm_weekday_id": 7
   },
   {
     "id": "538631",
@@ -26,7 +26,7 @@
     "link": "http://bgm.tv/subject/538631",
     "bgm_id": "538631",
     "bgm_score": 6.5,
-    "bgm_rating_total": 18,
+    "bgm_rating_total": 19,
     "bgm_weekday_id": 5
   },
   {
@@ -71,12 +71,12 @@
     "posterPath": "http://lain.bgm.tv/pic/cover/l/da/c8/712000_U6uYG.jpg",
     "releaseDate": "2026-10-18",
     "mediaType": "anime",
-    "rating": "6.1",
+    "rating": "6.3",
     "description": "[星期日]",
     "link": "http://bgm.tv/subject/712000",
     "bgm_id": "712000",
-    "bgm_score": 6.1,
-    "bgm_rating_total": 15,
+    "bgm_score": 6.3,
+    "bgm_rating_total": 16,
     "bgm_weekday_id": 7
   },
   {
