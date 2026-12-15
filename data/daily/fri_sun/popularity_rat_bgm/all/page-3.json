@@ -15,6 +15,21 @@
     "bgm_weekday_id": 5
   },
   {
+    "id": "665014",
+    "type": "link",
+    "title": "黑暗学院 第二季",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/74/5e/665014_YbeJ2.jpg",
+    "releaseDate": "2026-10-31",
+    "mediaType": "anime",
+    "rating": "6.7",
+    "description": "[星期六]",
+    "link": "http://bgm.tv/subject/665014",
+    "bgm_id": "665014",
+    "bgm_score": 6.7,
+    "bgm_rating_total": 7,
+    "bgm_weekday_id": 6
+  },
+  {
     "id": "688797",
     "type": "link",
     "title": "数码宝贝30周年纪念：我们选出的最佳冒险",
@@ -43,21 +58,6 @@
     "bgm_score": 6.5,
     "bgm_rating_total": 6,
     "bgm_weekday_id": 5
-  },
-  {
-    "id": "665014",
-    "type": "link",
-    "title": "黑暗学院 第二季",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/74/5e/665014_YbeJ2.jpg",
-    "releaseDate": "2026-10-31",
-    "mediaType": "anime",
-    "rating": "6.7",
-    "description": "[星期六]",
-    "link": "http://bgm.tv/subject/665014",
-    "bgm_id": "665014",
-    "bgm_score": 6.7,
-    "bgm_rating_total": 6,
-    "bgm_weekday_id": 6
   },
   {
     "id": "717907",
