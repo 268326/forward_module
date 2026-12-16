@@ -64,6 +64,17 @@
     "tmdb_source": "bangumi_data"
   },
   {
+    "id": "578262",
+    "type": "link",
+    "title": "BanG Dream! Ave Mujica prima aurora",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/a4/dd/578262_l1HWm.jpg",
+    "releaseDate": "2026-10-16",
+    "mediaType": "anime",
+    "rating": "5.2",
+    "description": "1话 /  2026年10月16日 / 柿本広大 / ブシロード / 信澤収、もちぶよ；动画人设：茶之原拓也、八森優香、Shin Joseph",
+    "link": "https://bgm.tv/subject/578262"
+  },
+  {
     "id": "73223",
     "type": "tmdb",
     "title": "黑色五叶草 第二季",
@@ -78,33 +89,6 @@
     "tmdb_season_number": 2,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "79166",
-    "type": "tmdb",
-    "title": "碧蓝之海 第三季",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/f1/bf/569116_n6dPq.jpg",
-    "releaseDate": "2026-07-06",
-    "mediaType": "tv",
-    "rating": "7.0",
-    "description": "12话 /  2026年7月6日 / 高松信司 / 井上堅二・吉岡公威（講談社「good!アフタヌーン」連載） / 草間英興",
-    "link": null,
-    "tmdb_id": "79166",
-    "tmdb_site_id": "tv/79166/season/3",
-    "tmdb_season_number": 3,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "578262",
-    "type": "link",
-    "title": "BanG Dream! Ave Mujica prima aurora",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/a4/dd/578262_l1HWm.jpg",
-    "releaseDate": "2026-10-16",
-    "mediaType": "anime",
-    "rating": "5.2",
-    "description": "1话 /  2026年10月16日 / 柿本広大 / ブシロード / 信澤収、もちぶよ；动画人设：茶之原拓也、八森優香、Shin Joseph",
-    "link": "https://bgm.tv/subject/578262"
   },
   {
     "id": "288588",
@@ -139,6 +123,22 @@
     "tmdb_source": "bangumi_data"
   },
   {
+    "id": "79166",
+    "type": "tmdb",
+    "title": "碧蓝之海 第三季",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/f1/bf/569116_n6dPq.jpg",
+    "releaseDate": "2026-07-06",
+    "mediaType": "tv",
+    "rating": "7.0",
+    "description": "12话 /  2026年7月6日 / 高松信司 / 井上堅二・吉岡公威（講談社「good!アフタヌーン」連載） / 草間英興",
+    "link": null,
+    "tmdb_id": "79166",
+    "tmdb_site_id": "tv/79166/season/3",
+    "tmdb_season_number": 3,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
     "id": "209867/season/1/episode/29",
     "type": "tmdb",
     "title": "葬送的芙莉莲 第二季",
@@ -155,13 +155,47 @@
     "tmdb_source": "bangumi_data"
   },
   {
+    "id": "65336",
+    "type": "tmdb",
+    "title": "3月的狮子",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/a7/86/147068_60GJJ.jpg",
+    "releaseDate": "2016-10-08",
+    "mediaType": "tv",
+    "rating": "8.3",
+    "description": "22话 /  2016年10月8日 / 新房昭之 / 羽海野チカ『3月のライオン』(白泉社 ヤングアニマル連載) / 杉山延寛",
+    "link": null,
+    "tmdb_id": "65336",
+    "tmdb_site_id": "tv/65336",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
+    "id": "341099",
+    "type": "tmdb",
+    "title": "魂环",
+    "posterPath": "https://image.tmdb.org/t/p/w500/2jGoYol1DyGpHlHgCGEada5ewmZ.jpg",
+    "releaseDate": "2026-12-27",
+    "mediaType": "tv",
+    "rating": "0.0",
+    "description": "被自己“灵魂”所犯下的重罪，就这样摆在眼前——。\n\n能看见灵体的初中生**桶屋风太**，命运因神秘转校生**石神矿子**的出现而彻底改变。\n\n“抹杀你的灵魂，斩断轮回。”矿子道出了将两人捆绑在一起的“前世因缘”。\n\n自己为何被盯上性命，又为何必须与矿子一战——。\n\n为了弄清缘由，风太跨越遥远古代直至未来，穿梭于时空之间，踏上巡历自身“前世”的壮绝灵魂之旅。\n\n当所有真相被揭开之时，等待两人命运的，是毁灭，还是救赎——！？",
+    "link": null,
+    "tmdb_id": "341099",
+    "tmdb_site_id": "tv/341099",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [
+      "JP"
+    ],
+    "tmdb_source": "tmdb_api"
+  },
+  {
     "id": "328010",
     "type": "tmdb",
     "title": "恶魔纹章",
     "posterPath": "https://image.tmdb.org/t/p/w500/69KzrOgunPvoQ80uj83DLxVMPBl.jpg",
     "releaseDate": "2026-11-06",
     "mediaType": "tv",
-    "rating": "8.0",
+    "rating": "7.7",
     "description": "“哥哥，这里是现实啊！”\n\n　　雪花小学六年级一班的芦原佑马，在游玩世界第一款 VRMMORPG《Actual Magic》时，踏入了游戏与现实融合的“新世界”。正当佑马因无法理解现状而陷入混乱时，班级第一美少女绵卷澄香出现在他面前。但她的容貌已发生近乎悲剧性的异变——那副姿态，简直只能让人联想到游戏里的“怪物”……\n\n　　“这既是游戏，亦是现实。”",
     "link": null,
     "tmdb_id": "328010",
@@ -216,40 +250,6 @@
     "link": null,
     "tmdb_id": "285574",
     "tmdb_site_id": "tv/285574",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "341099",
-    "type": "tmdb",
-    "title": "魂环",
-    "posterPath": "https://image.tmdb.org/t/p/w500/2jGoYol1DyGpHlHgCGEada5ewmZ.jpg",
-    "releaseDate": "2026-12-27",
-    "mediaType": "tv",
-    "rating": "0.0",
-    "description": "被自己“灵魂”所犯下的重罪，就这样摆在眼前——。\n\n能看见灵体的初中生**桶屋风太**，命运因神秘转校生**石神矿子**的出现而彻底改变。\n\n“抹杀你的灵魂，斩断轮回。”矿子道出了将两人捆绑在一起的“前世因缘”。\n\n自己为何被盯上性命，又为何必须与矿子一战——。\n\n为了弄清缘由，风太跨越遥远古代直至未来，穿梭于时空之间，踏上巡历自身“前世”的壮绝灵魂之旅。\n\n当所有真相被揭开之时，等待两人命运的，是毁灭，还是救赎——！？",
-    "link": null,
-    "tmdb_id": "341099",
-    "tmdb_site_id": "tv/341099",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "JP"
-    ],
-    "tmdb_source": "tmdb_api"
-  },
-  {
-    "id": "65336",
-    "type": "tmdb",
-    "title": "3月的狮子",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/a7/86/147068_60GJJ.jpg",
-    "releaseDate": "2016-10-08",
-    "mediaType": "tv",
-    "rating": "8.3",
-    "description": "22话 /  2016年10月8日 / 新房昭之 / 羽海野チカ『3月のライオン』(白泉社 ヤングアニマル連載) / 杉山延寛",
-    "link": null,
-    "tmdb_id": "65336",
-    "tmdb_site_id": "tv/65336",
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"

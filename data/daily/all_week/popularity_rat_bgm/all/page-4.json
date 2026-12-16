@@ -71,12 +71,12 @@
     "posterPath": "http://lain.bgm.tv/pic/cover/l/da/c8/712000_U6uYG.jpg",
     "releaseDate": "2026-10-18",
     "mediaType": "anime",
-    "rating": "6.3",
+    "rating": "6.4",
     "description": "[星期日]",
     "link": "http://bgm.tv/subject/712000",
     "bgm_id": "712000",
-    "bgm_score": 6.3,
-    "bgm_rating_total": 16,
+    "bgm_score": 6.4,
+    "bgm_rating_total": 17,
     "bgm_weekday_id": 7
   },
   {
@@ -200,6 +200,21 @@
     "bgm_weekday_id": 1
   },
   {
+    "id": "716967",
+    "type": "link",
+    "title": "乱世千金倪亚‧利斯顿 迷你动画",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/43/67/716967_cp68P.jpg",
+    "releaseDate": "2026-10-15",
+    "mediaType": "anime",
+    "rating": "7.0",
+    "description": "[星期四]",
+    "link": "http://bgm.tv/subject/716967",
+    "bgm_id": "716967",
+    "bgm_score": 7.0,
+    "bgm_rating_total": 4,
+    "bgm_weekday_id": 4
+  },
+  {
     "id": "717907",
     "type": "link",
     "title": "世界计划 缤纷舞台！ feat. 初音未来 6周年纪念曲『Emerald』2DMV",
@@ -213,21 +228,6 @@
     "bgm_score": 4.8,
     "bgm_rating_total": 4,
     "bgm_weekday_id": 6
-  },
-  {
-    "id": "716967",
-    "type": "link",
-    "title": "乱世千金倪亚‧利斯顿 迷你动画",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/43/67/716967_cp68P.jpg",
-    "releaseDate": "2026-10-15",
-    "mediaType": "anime",
-    "rating": "6.0",
-    "description": "[星期四]",
-    "link": "http://bgm.tv/subject/716967",
-    "bgm_id": "716967",
-    "bgm_score": 6.0,
-    "bgm_rating_total": 3,
-    "bgm_weekday_id": 4
   },
   {
     "id": "698981",
