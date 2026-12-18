@@ -1,5 +1,20 @@
 [
   {
+    "id": "712000",
+    "type": "link",
+    "title": "牧神记5",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/da/c8/712000_U6uYG.jpg",
+    "releaseDate": "2026-10-18",
+    "mediaType": "anime",
+    "rating": "6.4",
+    "description": "[星期日]",
+    "link": "http://bgm.tv/subject/712000",
+    "bgm_id": "712000",
+    "bgm_score": 6.4,
+    "bgm_rating_total": 17,
+    "bgm_weekday_id": 7
+  },
+  {
     "id": "563508",
     "type": "link",
     "title": "神秘面包小子",
@@ -353,20 +368,5 @@
     "bgm_score": 4.0,
     "bgm_rating_total": 1,
     "bgm_weekday_id": 6
-  },
-  {
-    "id": "632817",
-    "type": "link",
-    "title": "肥志百科 第15季",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/3e/4b/632817_iiHlp.jpg",
-    "releaseDate": "2026-10-04",
-    "mediaType": "anime",
-    "rating": "6.0",
-    "description": "[星期日]",
-    "link": "http://bgm.tv/subject/632817",
-    "bgm_id": "632817",
-    "bgm_score": 6.0,
-    "bgm_rating_total": 1,
-    "bgm_weekday_id": 7
   }
 ]

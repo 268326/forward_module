@@ -1,5 +1,25 @@
 [
   {
+    "id": "337290",
+    "type": "tmdb",
+    "title": "小狸猫与小狐狸",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/49/6a/638081_tc7A0.jpg",
+    "releaseDate": "2026-10-04",
+    "mediaType": "tv",
+    "rating": "5.0",
+    "description": "[星期日]",
+    "link": null,
+    "bgm_id": "638081",
+    "bgm_score": 5.0,
+    "bgm_rating_total": 20,
+    "bgm_weekday_id": 7,
+    "tmdb_id": "337290",
+    "tmdb_site_id": "tv/337290",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
     "id": "715907",
     "type": "link",
     "title": "罗德岛学院",
@@ -353,20 +373,5 @@
     "bgm_score": 6.0,
     "bgm_rating_total": 1,
     "bgm_weekday_id": 1
-  },
-  {
-    "id": "704737",
-    "type": "link",
-    "title": "シルバニアファミリー フレアのカラフル・エブリデイ",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/7d/06/704737_iWzS7.jpg",
-    "releaseDate": "2026-10-01",
-    "mediaType": "anime",
-    "rating": "5.0",
-    "description": "[星期四]",
-    "link": "http://bgm.tv/subject/704737",
-    "bgm_id": "704737",
-    "bgm_score": 5.0,
-    "bgm_rating_total": 1,
-    "bgm_weekday_id": 4
   }
 ]
