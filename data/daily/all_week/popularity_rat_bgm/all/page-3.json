@@ -1,25 +1,5 @@
 [
   {
-    "id": "295420",
-    "type": "tmdb",
-    "title": "朱色假面",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/3a/11/568525_ovn2M.jpg",
-    "releaseDate": "2026-10-10",
-    "mediaType": "tv",
-    "rating": "5.3",
-    "description": "[星期六]",
-    "link": null,
-    "bgm_id": "568525",
-    "bgm_score": 5.3,
-    "bgm_rating_total": 108,
-    "bgm_weekday_id": 6,
-    "tmdb_id": "295420",
-    "tmdb_site_id": "tv/295420",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
     "id": "303060",
     "type": "tmdb",
     "title": "极致软弱千金小姐，不小心答应了精明未婚夫的赌局",
@@ -31,7 +11,7 @@
     "link": null,
     "bgm_id": "596771",
     "bgm_score": 4.6,
-    "bgm_rating_total": 105,
+    "bgm_rating_total": 107,
     "bgm_weekday_id": 7,
     "tmdb_id": "303060",
     "tmdb_site_id": "tv/303060",
@@ -453,5 +433,25 @@
     "bgm_score": 6.1,
     "bgm_rating_total": 23,
     "bgm_weekday_id": 1
+  },
+  {
+    "id": "337290",
+    "type": "tmdb",
+    "title": "小狸猫与小狐狸",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/49/6a/638081_tc7A0.jpg",
+    "releaseDate": "2026-10-04",
+    "mediaType": "tv",
+    "rating": "5.0",
+    "description": "[星期日]",
+    "link": null,
+    "bgm_id": "638081",
+    "bgm_score": 5.0,
+    "bgm_rating_total": 20,
+    "bgm_weekday_id": 7,
+    "tmdb_id": "337290",
+    "tmdb_site_id": "tv/337290",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   }
 ]

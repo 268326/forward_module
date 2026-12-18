@@ -1,25 +1,5 @@
 [
   {
-    "id": "307903",
-    "type": "tmdb",
-    "title": "恐怖收集者",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/7b/a7/613256_fxVvG.jpg",
-    "releaseDate": "2026-10-10",
-    "mediaType": "tv",
-    "rating": "4.2",
-    "description": "[星期六]",
-    "link": null,
-    "bgm_id": "613256",
-    "bgm_score": 4.2,
-    "bgm_rating_total": 98,
-    "bgm_weekday_id": 6,
-    "tmdb_id": "307903",
-    "tmdb_site_id": "tv/307903",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
     "id": "303272",
     "type": "tmdb",
     "title": "魔法骑士雷阿斯",
@@ -433,5 +413,20 @@
     "bgm_score": 7.0,
     "bgm_rating_total": 17,
     "bgm_weekday_id": 5
+  },
+  {
+    "id": "712000",
+    "type": "link",
+    "title": "牧神记5",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/da/c8/712000_U6uYG.jpg",
+    "releaseDate": "2026-10-18",
+    "mediaType": "anime",
+    "rating": "6.4",
+    "description": "[星期日]",
+    "link": "http://bgm.tv/subject/712000",
+    "bgm_id": "712000",
+    "bgm_score": 6.4,
+    "bgm_rating_total": 17,
+    "bgm_weekday_id": 7
   }
 ]
