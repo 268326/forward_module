@@ -6,7 +6,7 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/17/c7/554779_oPitO.jpg",
     "releaseDate": "2026-10-03",
     "mediaType": "tv",
-    "rating": "7.8",
+    "rating": "7.9",
     "description": "12话 /  2026年10月3日 / 龍輪直征 / むちまろ（講談社「週刊少年マガジン」連載） / 今村亮",
     "link": null,
     "tmdb_id": "283938",
@@ -80,6 +80,22 @@
     "tmdb_source": "bangumi_data"
   },
   {
+    "id": "45790/season/6/episode/2",
+    "type": "tmdb",
+    "title": "飙马野郎 JOJO的奇妙冒险 第二&第三赛段",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/ab/4f/639938_2JKQ7.jpg",
+    "releaseDate": "2026-09-25",
+    "mediaType": "tv",
+    "rating": "7.2",
+    "description": "11话 /  2026年9月25日 / 木村泰大・髙橋秀弥 / 荒木飛呂彦（集英社ジャンプ コミックス刊） / 津曲大介",
+    "link": null,
+    "tmdb_id": "45790/season/6/episode/2",
+    "tmdb_site_id": "tv/45790/season/6/episode/2",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
     "id": "313346",
     "type": "tmdb",
     "title": "被放逐的作弊赋予魔术师享受随心所欲的第二人生。",
@@ -98,22 +114,6 @@
     "tmdb_source": "tmdb_api"
   },
   {
-    "id": "45790/season/6/episode/2",
-    "type": "tmdb",
-    "title": "飙马野郎 JOJO的奇妙冒险 第二&第三赛段",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/ab/4f/639938_2JKQ7.jpg",
-    "releaseDate": "2026-09-25",
-    "mediaType": "tv",
-    "rating": "7.2",
-    "description": "11话 /  2026年9月25日 / 木村泰大・髙橋秀弥 / 荒木飛呂彦（集英社ジャンプ コミックス刊） / 津曲大介",
-    "link": null,
-    "tmdb_id": "45790/season/6/episode/2",
-    "tmdb_site_id": "tv/45790/season/6/episode/2",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
     "id": "220542/season/1/episode/49",
     "type": "tmdb",
     "title": "药屋少女的呢喃 第三季",
@@ -130,22 +130,6 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "313068",
-    "type": "tmdb",
-    "title": "你好，我是受心上人所托来做恋爱药的魔女。",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/73/99/624923_4u99L.jpg",
-    "releaseDate": "2026-10-05",
-    "mediaType": "tv",
-    "rating": "6.7",
-    "description": "12话 /  2026年10月5日 / 草川啓造 / 六つ花えいこ / 石川雅一",
-    "link": null,
-    "tmdb_id": "313068",
-    "tmdb_site_id": "tv/313068",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
     "id": "321518",
     "type": "tmdb",
     "title": "世界最强的魔女，就此开始",
@@ -157,6 +141,22 @@
     "link": null,
     "tmdb_id": "321518",
     "tmdb_site_id": "tv/321518",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
+    "id": "313068",
+    "type": "tmdb",
+    "title": "你好，我是受心上人所托来做恋爱药的魔女。",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/73/99/624923_4u99L.jpg",
+    "releaseDate": "2026-10-05",
+    "mediaType": "tv",
+    "rating": "6.8",
+    "description": "12话 /  2026年10月5日 / 草川啓造 / 六つ花えいこ / 石川雅一",
+    "link": null,
+    "tmdb_id": "313068",
+    "tmdb_site_id": "tv/313068",
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
@@ -194,22 +194,6 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "335194",
-    "type": "tmdb",
-    "title": "魔法★探险家",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/f5/6b/456078_jtjPi.jpg",
-    "releaseDate": "2026-10-03",
-    "mediaType": "tv",
-    "rating": "6.3",
-    "description": "13话 /  2026年10月3日 / 大橋一輝 / 入栖（株式会社KADOKAWA角川スニーカー文庫刊） / 木宮亮介",
-    "link": null,
-    "tmdb_id": "335194",
-    "tmdb_site_id": "tv/335194",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
     "id": "283428/season/1/episode/15",
     "type": "tmdb",
     "title": "冰之城墙 第二季",
@@ -221,6 +205,22 @@
     "link": null,
     "tmdb_id": "283428/season/1/episode/15",
     "tmdb_site_id": "tv/283428/season/1/episode/15",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
+    "id": "335194",
+    "type": "tmdb",
+    "title": "魔法★探险家",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/f5/6b/456078_jtjPi.jpg",
+    "releaseDate": "2026-10-03",
+    "mediaType": "tv",
+    "rating": "6.3",
+    "description": "13话 /  2026年10月3日 / 大橋一輝 / 入栖（株式会社KADOKAWA角川スニーカー文庫刊） / 木宮亮介",
+    "link": null,
+    "tmdb_id": "335194",
+    "tmdb_site_id": "tv/335194",
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
@@ -274,6 +274,17 @@
     "tmdb_source": "bangumi_data"
   },
   {
+    "id": "593863",
+    "type": "link",
+    "title": "罗小黑战记 学前篇",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/86/cd/593863_7u0XX.jpg",
+    "releaseDate": "2026-10-30",
+    "mediaType": "anime",
+    "rating": "7.7",
+    "description": "6话 /  2026年10月30日 / 呆尾(周达炜) / 小黄(黄黎婕)、小鳄鱼、毛獭、波波",
+    "link": "https://bgm.tv/subject/593863"
+  },
+  {
     "id": "334504",
     "type": "tmdb",
     "title": "不擅交际的未亡人雪女与诅咒戒指",
@@ -288,17 +299,6 @@
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "593863",
-    "type": "link",
-    "title": "罗小黑战记 学前篇",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/86/cd/593863_7u0XX.jpg",
-    "releaseDate": "2026-10-30",
-    "mediaType": "anime",
-    "rating": "7.7",
-    "description": "6话 /  2026年10月30日 / 呆尾(周达炜) / 小黄(黄黎婕)、小鳄鱼、毛獭、波波",
-    "link": "https://bgm.tv/subject/593863"
   },
   {
     "id": "305313",
@@ -333,22 +333,6 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "134667",
-    "type": "tmdb",
-    "title": "转生就是剑 第二季",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/ee/ed/412008_2PmNb.jpg",
-    "releaseDate": "2026-10-07",
-    "mediaType": "tv",
-    "rating": "6.5",
-    "description": "12话 /  2026年10月7日 / 石平信司 / 棚架ユウ（GCノベルズ『転生したら剣でした』／マイクロマガジン社刊） / 齋藤温子",
-    "link": null,
-    "tmdb_id": "134667",
-    "tmdb_site_id": "tv/134667/season/2",
-    "tmdb_season_number": 2,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
     "id": "280042/season/1/episode/13",
     "type": "tmdb",
     "title": "野生的大魔王出现了！第二季",
@@ -365,18 +349,34 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "283692",
+    "id": "94664",
     "type": "tmdb",
-    "title": "一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/3e/fc/536270_51P45.jpg",
-    "releaseDate": "2026-10-04",
+    "title": "无职转生 第三季 ～到了异世界就拿出真本事～",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/1f/9e/501963_bXlEP.jpg",
+    "releaseDate": "2026-07-04",
     "mediaType": "tv",
-    "rating": "5.8",
-    "description": "13话 /  2026年10月4日 / ながはまのりひこ / リュート（カドカワBOOKS刊） / 末岡正美、山本善弥",
+    "rating": "8.0",
+    "description": "14话 /  2026年7月4日 / 渋谷亮介 / 理不尽な孫の手（MFブックス／KADOKAWA刊） / 嶋田真恵・古川良太",
     "link": null,
-    "tmdb_id": "283692",
-    "tmdb_site_id": "tv/283692",
-    "tmdb_season_number": null,
+    "tmdb_id": "94664",
+    "tmdb_site_id": "tv/94664/season/3",
+    "tmdb_season_number": 3,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
+    "id": "134667",
+    "type": "tmdb",
+    "title": "转生就是剑 第二季",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/ee/ed/412008_2PmNb.jpg",
+    "releaseDate": "2026-10-07",
+    "mediaType": "tv",
+    "rating": "6.5",
+    "description": "12话 /  2026年10月7日 / 石平信司 / 棚架ユウ（GCノベルズ『転生したら剣でした』／マイクロマガジン社刊） / 齋藤温子",
+    "link": null,
+    "tmdb_id": "134667",
+    "tmdb_site_id": "tv/134667/season/2",
+    "tmdb_season_number": 2,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
   }

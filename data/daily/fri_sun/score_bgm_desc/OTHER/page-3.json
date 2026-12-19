@@ -1,5 +1,25 @@
 [
   {
+    "id": "317259",
+    "type": "tmdb",
+    "title": "至高之力",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/42/ae/636512_oOtDt.jpg",
+    "releaseDate": "2026-10-03",
+    "mediaType": "tv",
+    "rating": "5.1",
+    "description": "[星期六]",
+    "link": null,
+    "bgm_id": "636512",
+    "bgm_score": 5.1,
+    "bgm_rating_total": 365,
+    "bgm_weekday_id": 6,
+    "tmdb_id": "317259",
+    "tmdb_site_id": "tv/317259",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
     "id": "337290",
     "type": "tmdb",
     "title": "小狸猫与小狐狸",
@@ -85,26 +105,6 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "337195",
-    "type": "tmdb",
-    "title": "しろたん",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/62/0c/637206_BoQXi.jpg",
-    "releaseDate": "2026-10-03",
-    "mediaType": "tv",
-    "rating": "4.5",
-    "description": "[星期六]",
-    "link": null,
-    "bgm_id": "637206",
-    "bgm_score": 4.5,
-    "bgm_rating_total": 2,
-    "bgm_weekday_id": 6,
-    "tmdb_id": "337195",
-    "tmdb_site_id": "tv/337195",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
     "id": "563508",
     "type": "link",
     "title": "神秘面包小子",
@@ -151,7 +151,7 @@
     "link": null,
     "bgm_id": "647220",
     "bgm_score": 4.2,
-    "bgm_rating_total": 266,
+    "bgm_rating_total": 269,
     "bgm_weekday_id": 7,
     "tmdb_id": "336654",
     "tmdb_site_id": "tv/336654",
@@ -171,7 +171,7 @@
     "link": "http://bgm.tv/subject/701782",
     "bgm_id": "701782",
     "bgm_score": 4.0,
-    "bgm_rating_total": 92,
+    "bgm_rating_total": 94,
     "bgm_weekday_id": 5
   },
   {

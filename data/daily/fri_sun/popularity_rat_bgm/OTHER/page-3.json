@@ -45,6 +45,26 @@
     "bgm_weekday_id": 5
   },
   {
+    "id": "337195",
+    "type": "tmdb",
+    "title": "しろたん",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/62/0c/637206_BoQXi.jpg",
+    "releaseDate": "2026-10-03",
+    "mediaType": "tv",
+    "rating": "5.3",
+    "description": "[星期六]",
+    "link": null,
+    "bgm_id": "637206",
+    "bgm_score": 5.3,
+    "bgm_rating_total": 3,
+    "bgm_weekday_id": 6,
+    "tmdb_id": "337195",
+    "tmdb_site_id": "tv/337195",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
     "id": "712500",
     "type": "link",
     "title": "万圣街 特别篇 古堡的秘密",
@@ -75,24 +95,19 @@
     "bgm_weekday_id": 7
   },
   {
-    "id": "337195",
-    "type": "tmdb",
-    "title": "しろたん",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/62/0c/637206_BoQXi.jpg",
+    "id": "694622",
+    "type": "link",
+    "title": "ねずみくんのチョッキ 第2期",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/fe/1b/694622_NhQb3.jpg",
     "releaseDate": "2026-10-03",
-    "mediaType": "tv",
-    "rating": "4.5",
+    "mediaType": "anime",
+    "rating": "6.5",
     "description": "[星期六]",
-    "link": null,
-    "bgm_id": "637206",
-    "bgm_score": 4.5,
+    "link": "http://bgm.tv/subject/694622",
+    "bgm_id": "694622",
+    "bgm_score": 6.5,
     "bgm_rating_total": 2,
-    "bgm_weekday_id": 6,
-    "tmdb_id": "337195",
-    "tmdb_site_id": "tv/337195",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
+    "bgm_weekday_id": 6
   },
   {
     "id": "716251",
@@ -123,21 +138,6 @@
     "bgm_score": 6.0,
     "bgm_rating_total": 1,
     "bgm_weekday_id": 5
-  },
-  {
-    "id": "694622",
-    "type": "link",
-    "title": "ねずみくんのチョッキ 第2期",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/fe/1b/694622_NhQb3.jpg",
-    "releaseDate": "2026-10-03",
-    "mediaType": "anime",
-    "rating": "6.0",
-    "description": "[星期六]",
-    "link": "http://bgm.tv/subject/694622",
-    "bgm_id": "694622",
-    "bgm_score": 6.0,
-    "bgm_rating_total": 1,
-    "bgm_weekday_id": 6
   },
   {
     "id": "733809",
