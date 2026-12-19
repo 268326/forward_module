@@ -64,15 +64,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "581920",
-    "type": "link",
+    "id": "1545621",
+    "type": "tmdb",
     "title": "名侦探柯南 高速公路的堕天使",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/34/fe/581920_33MXx.jpg",
     "releaseDate": "2026-04-10",
-    "mediaType": "anime",
+    "mediaType": "movie",
     "rating": "4.6",
     "description": "1话 /  2026年4月10日 / 蓮井隆弘 / 青山剛昌（小学館「週刊少年サンデー」連載中） / 須藤昌朋",
-    "link": "https://bgm.tv/subject/581920"
+    "link": null,
+    "tmdb_id": "1545621",
+    "tmdb_site_id": "movie/1545621",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "65942/season/1/episode/67",
@@ -175,7 +180,7 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/65/61/393010_EIOi9.jpg",
     "releaseDate": "2026-10-07",
     "mediaType": "tv",
-    "rating": "5.1",
+    "rating": "5.0",
     "description": "13话 /  2026年10月7日 / 栗原学 / 二語十（MF文库J「探偵はもう、死んでいる。」/KADOKAWA刊） / 伊藤陽祐",
     "link": null,
     "tmdb_id": "117061",
@@ -303,7 +308,7 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/6d/79/589284_wvBxd.jpg",
     "releaseDate": "2026-10-16",
     "mediaType": "anime",
-    "rating": "7.7",
+    "rating": "7.8",
     "description": "1话 /  2026年10月16日 / 増井壮一 / 鴨志田一（電撃文庫刊「『青春ブタ野郎』シリーズ」） / 田村里美",
     "link": "https://bgm.tv/subject/589284"
   },

@@ -368,14 +368,19 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "456077",
-    "type": "link",
+    "id": "118821",
+    "type": "tmdb",
     "title": "世界顶尖的暗杀者转生为异世界贵族 第二季",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/0a/9d/456077_0Fzcd.jpg",
     "releaseDate": "2027-01-13",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "6.2",
     "description": "12话 /  2027年1月13日 / 田村正文 / 月夜涙（株式会社KADOKAWA 角川スニーカー文庫刊） / 長田絵里",
-    "link": "https://bgm.tv/subject/456077"
+    "link": null,
+    "tmdb_id": "118821",
+    "tmdb_site_id": "tv/118821/season/2",
+    "tmdb_season_number": 2,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   }
 ]

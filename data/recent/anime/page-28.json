@@ -110,19 +110,17 @@
     "id": "300700",
     "type": "tmdb",
     "title": "风之继承者",
-    "posterPath": "https://image.tmdb.org/t/p/w500/xXnRYHSf84PMqi2KYR9m5zJT9MI.jpg",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/2c/c7/584910_u1g1u.jpg",
     "releaseDate": "2027-01-10",
     "mediaType": "tv",
-    "rating": "0.0",
-    "description": "文久3年6月。失去记忆的一名队员被运进京都壬生浪士组屯所。向这样的他伸出手的是壬生浪士组队勤·冲田总司。“你的名字是立川迅助”从那里开始的丧失记忆的迅助，作为队伍的日子。没想到在幕末的混乱中，壬生浪士组——新选组的存在感不断增加，迅助们被激荡的浪潮所吞没。当迅助找回所有的记忆时，世界发生了巨大的变化——",
+    "rating": "",
+    "description": "13话 /  2027年1月10日 / 河村友宏 / アニプレックス[Aniplex]／成井豊 / 蝦名芙美",
     "link": null,
     "tmdb_id": "300700",
     "tmdb_site_id": "tv/300700",
     "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "JP"
-    ],
-    "tmdb_source": "tmdb_api"
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "735431",

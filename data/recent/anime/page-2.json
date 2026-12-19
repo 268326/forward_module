@@ -66,15 +66,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "578262",
-    "type": "link",
+    "id": "1614539",
+    "type": "tmdb",
     "title": "BanG Dream! Ave Mujica prima aurora",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/a4/dd/578262_l1HWm.jpg",
     "releaseDate": "2026-10-16",
-    "mediaType": "anime",
+    "mediaType": "movie",
     "rating": "5.3",
     "description": "1话 /  2026年10月16日 / 柿本広大 / ブシロード / 信澤収、もちぶよ；动画人设：茶之原拓也、八森優香、Shin Joseph",
-    "link": "https://bgm.tv/subject/578262"
+    "link": null,
+    "tmdb_id": "1614539",
+    "tmdb_site_id": "movie/1614539",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "65336",
