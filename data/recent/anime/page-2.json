@@ -1,5 +1,21 @@
 [
   {
+    "id": "94664",
+    "type": "tmdb",
+    "title": "无职转生 第三季 ～到了异世界就拿出真本事～",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/1f/9e/501963_bXlEP.jpg",
+    "releaseDate": "2026-07-04",
+    "mediaType": "tv",
+    "rating": "8.0",
+    "description": "14话 /  2026年7月4日 / 渋谷亮介 / 理不尽な孫の手（MFブックス／KADOKAWA刊） / 嶋田真恵・古川良太",
+    "link": null,
+    "tmdb_id": "94664",
+    "tmdb_site_id": "tv/94664/season/3",
+    "tmdb_season_number": 3,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
     "id": "283692",
     "type": "tmdb",
     "title": "一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活",
@@ -32,22 +48,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "341099",
+    "id": "65336",
     "type": "tmdb",
-    "title": "魂环",
-    "posterPath": "https://image.tmdb.org/t/p/w500/2jGoYol1DyGpHlHgCGEada5ewmZ.jpg",
-    "releaseDate": "2026-12-27",
+    "title": "3月的狮子",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/a7/86/147068_60GJJ.jpg",
+    "releaseDate": "2016-10-08",
     "mediaType": "tv",
-    "rating": "0.0",
-    "description": "被自己“灵魂”所犯下的重罪，就这样摆在眼前——。\n\n能看见灵体的初中生**桶屋风太**，命运因神秘转校生**石神矿子**的出现而彻底改变。\n\n“抹杀你的灵魂，斩断轮回。”矿子道出了将两人捆绑在一起的“前世因缘”。\n\n自己为何被盯上性命，又为何必须与矿子一战——。\n\n为了弄清缘由，风太跨越遥远古代直至未来，穿梭于时空之间，踏上巡历自身“前世”的壮绝灵魂之旅。\n\n当所有真相被揭开之时，等待两人命运的，是毁灭，还是救赎——！？",
+    "rating": "8.3",
+    "description": "22话 /  2016年10月8日 / 新房昭之 / 羽海野チカ『3月のライオン』(白泉社 ヤングアニマル連載) / 杉山延寛",
     "link": null,
-    "tmdb_id": "341099",
-    "tmdb_site_id": "tv/341099",
+    "tmdb_id": "65336",
+    "tmdb_site_id": "tv/65336",
     "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "JP"
-    ],
-    "tmdb_source": "tmdb_api"
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "259140/season/1/episode/25",
@@ -56,8 +70,8 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/7a/49/637802_YVTam.jpg",
     "releaseDate": "2026-10-03",
     "mediaType": "tv",
-    "rating": "7.6",
-    "description": "2026年10月3日 / 宇田鋼之介 / 高橋留美子（小学館「少年サンデーコミックス」刊） / 谷口宏美",
+    "rating": "7.5",
+    "description": "12话 /  2026年10月3日 / 宇田鋼之介 / 高橋留美子（小学館「少年サンデーコミックス」刊） / 谷口宏美",
     "link": null,
     "tmdb_id": "259140/season/1/episode/25",
     "tmdb_site_id": "tv/259140/season/1/episode/25",
@@ -82,22 +96,6 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "65336",
-    "type": "tmdb",
-    "title": "3月的狮子",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/a7/86/147068_60GJJ.jpg",
-    "releaseDate": "2016-10-08",
-    "mediaType": "tv",
-    "rating": "8.3",
-    "description": "22话 /  2016年10月8日 / 新房昭之 / 羽海野チカ『3月のライオン』(白泉社 ヤングアニマル連載) / 杉山延寛",
-    "link": null,
-    "tmdb_id": "65336",
-    "tmdb_site_id": "tv/65336",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
     "id": "288971",
     "type": "tmdb",
     "title": "穹庐下的魔女",
@@ -109,22 +107,6 @@
     "link": null,
     "tmdb_id": "288971",
     "tmdb_site_id": "tv/288971",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "287028",
-    "type": "tmdb",
-    "title": "画完这个再去死",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/8b/c0/545917_GoNvI.jpg",
-    "releaseDate": "2026-07-03",
-    "mediaType": "tv",
-    "rating": "8.1",
-    "description": "12话 /  2026年7月3日 / 赤城博昭 / とよ田みのる（小学館「ゲッサン」連載中） / 瀬川健寿",
-    "link": null,
-    "tmdb_id": "287028",
-    "tmdb_site_id": "tv/287028",
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
@@ -142,6 +124,22 @@
     "tmdb_id": "73223",
     "tmdb_site_id": "tv/73223/season/2",
     "tmdb_season_number": 2,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
+    "id": "287028",
+    "type": "tmdb",
+    "title": "画完这个再去死",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/8b/c0/545917_GoNvI.jpg",
+    "releaseDate": "2026-07-03",
+    "mediaType": "tv",
+    "rating": "8.1",
+    "description": "12话 /  2026年7月3日 / 赤城博昭 / とよ田みのる（小学館「ゲッサン」連載中） / 瀬川健寿",
+    "link": null,
+    "tmdb_id": "287028",
+    "tmdb_site_id": "tv/287028",
+    "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
   },
@@ -258,6 +256,22 @@
     "tmdb_source": "bangumi_data"
   },
   {
+    "id": "283905",
+    "type": "tmdb",
+    "title": "上伊那牡丹，酒醉身姿似百合花般",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/30/1b/543360_Ru78k.jpg",
+    "releaseDate": "2026-04-10",
+    "mediaType": "tv",
+    "rating": "7.1",
+    "description": "12话 /  2026年4月10日 / 佐久間貴史 / 塀（秋田書店「チャンピオンクロス」連載） / 吉成鋼",
+    "link": null,
+    "tmdb_id": "283905",
+    "tmdb_site_id": "tv/283905",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
     "id": "328010",
     "type": "tmdb",
     "title": "恶魔纹章",
@@ -292,17 +306,17 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "283905",
+    "id": "24835",
     "type": "tmdb",
-    "title": "上伊那牡丹，酒醉身姿似百合花般",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/30/1b/543360_Ru78k.jpg",
-    "releaseDate": "2026-04-10",
+    "title": "CLANNAD",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/28/38/51_6PN42.jpg",
+    "releaseDate": "2007-10-04",
     "mediaType": "tv",
-    "rating": "7.1",
-    "description": "12话 /  2026年4月10日 / 佐久間貴史 / 塀（秋田書店「チャンピオンクロス」連載） / 吉成鋼",
+    "rating": "8.4",
+    "description": "23话 /  2007年10月4日 / 石原立也 / Key/VISUAL ARTS / 池田和美",
     "link": null,
-    "tmdb_id": "283905",
-    "tmdb_site_id": "tv/283905",
+    "tmdb_id": "24835",
+    "tmdb_site_id": "tv/24835",
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
@@ -324,20 +338,22 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "323937",
+    "id": "261305",
     "type": "tmdb",
-    "title": "兽王武神丹帝拜恩",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/3b/a5/657778_7HXP5.jpg",
-    "releaseDate": "2026-10-07",
+    "title": "火旺",
+    "posterPath": "https://image.tmdb.org/t/p/w500/wykPq7U3KZoeE1G1qp6Ub3KynQg.jpg",
+    "releaseDate": "2026-12-05",
     "mediaType": "tv",
-    "rating": "5.7",
-    "description": "12话 /  2026年10月7日 / 曹毅 / グッドスマイルカンパニー[Good Smile Company]・ライデンフィルム / robin",
+    "rating": "8.7",
+    "description": "改编自另类修仙小说《道诡异仙》。诡异的天道，异常的仙佛，是真？是假？ 陷入迷惘的李火旺无法分辨。",
     "link": null,
-    "tmdb_id": "323937",
-    "tmdb_site_id": "tv/323937",
+    "tmdb_id": "261305",
+    "tmdb_site_id": "tv/261305",
     "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
+    "tmdb_origin_countries": [
+      "CN"
+    ],
+    "tmdb_source": "tmdb_api"
   },
   {
     "id": "206630",
@@ -367,22 +383,6 @@
     "link": null,
     "tmdb_id": "283428",
     "tmdb_site_id": "tv/283428",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "24835",
-    "type": "tmdb",
-    "title": "CLANNAD",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/28/38/51_6PN42.jpg",
-    "releaseDate": "2007-10-04",
-    "mediaType": "tv",
-    "rating": "8.4",
-    "description": "23话 /  2007年10月4日 / 石原立也 / Key/VISUAL ARTS / 池田和美",
-    "link": null,
-    "tmdb_id": "24835",
-    "tmdb_site_id": "tv/24835",
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
