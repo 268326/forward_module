@@ -11,7 +11,7 @@
     "link": null,
     "bgm_id": "638081",
     "bgm_score": 5.1,
-    "bgm_rating_total": 22,
+    "bgm_rating_total": 23,
     "bgm_weekday_id": 7,
     "tmdb_id": "337290",
     "tmdb_site_id": "tv/337290",
@@ -200,6 +200,21 @@
     "bgm_weekday_id": 4
   },
   {
+    "id": "716967",
+    "type": "link",
+    "title": "乱世千金倪亚‧利斯顿 迷你动画",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/43/67/716967_cp68P.jpg",
+    "releaseDate": "2026-10-15",
+    "mediaType": "anime",
+    "rating": "7.0",
+    "description": "[星期四]",
+    "link": "http://bgm.tv/subject/716967",
+    "bgm_id": "716967",
+    "bgm_score": 7.0,
+    "bgm_rating_total": 5,
+    "bgm_weekday_id": 4
+  },
+  {
     "id": "337195",
     "type": "tmdb",
     "title": "しろたん",
@@ -220,6 +235,21 @@
     "tmdb_source": "bangumi_data"
   },
   {
+    "id": "708612",
+    "type": "link",
+    "title": "黑暗召唤师在地下恋爱中 迷你动画剧场",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/9c/1d/708612_jks1j.jpg",
+    "releaseDate": "2026-10-04",
+    "mediaType": "anime",
+    "rating": "5.0",
+    "description": "[星期日]",
+    "link": "http://bgm.tv/subject/708612",
+    "bgm_id": "708612",
+    "bgm_score": 5.0,
+    "bgm_rating_total": 5,
+    "bgm_weekday_id": 7
+  },
+  {
     "id": "710874",
     "type": "link",
     "title": "宝可梦动画图鉴 第六季 云岫寻踪",
@@ -233,36 +263,6 @@
     "bgm_score": 5.3,
     "bgm_rating_total": 4,
     "bgm_weekday_id": 1
-  },
-  {
-    "id": "716967",
-    "type": "link",
-    "title": "乱世千金倪亚‧利斯顿 迷你动画",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/43/67/716967_cp68P.jpg",
-    "releaseDate": "2026-10-15",
-    "mediaType": "anime",
-    "rating": "7.0",
-    "description": "[星期四]",
-    "link": "http://bgm.tv/subject/716967",
-    "bgm_id": "716967",
-    "bgm_score": 7.0,
-    "bgm_rating_total": 4,
-    "bgm_weekday_id": 4
-  },
-  {
-    "id": "708612",
-    "type": "link",
-    "title": "黑暗召唤师在地下恋爱中 迷你动画剧场",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/9c/1d/708612_jks1j.jpg",
-    "releaseDate": "2026-10-04",
-    "mediaType": "anime",
-    "rating": "5.0",
-    "description": "[星期日]",
-    "link": "http://bgm.tv/subject/708612",
-    "bgm_id": "708612",
-    "bgm_score": 5.0,
-    "bgm_rating_total": 4,
-    "bgm_weekday_id": 7
   },
   {
     "id": "698981",

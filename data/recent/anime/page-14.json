@@ -283,15 +283,22 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "668211",
-    "type": "link",
-    "title": "伤口和绷带",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/5e/4c/668211_D5oww.jpg",
+    "id": "328525",
+    "type": "tmdb",
+    "title": "伤口与绷带",
+    "posterPath": "https://image.tmdb.org/t/p/w500/mbU7JEQWGI1waT63pTltZ8nQ5wU.jpg",
     "releaseDate": "2027-01-09",
-    "mediaType": "anime",
-    "rating": "",
-    "description": "2027年1月9日 / 石田美由紀 / 七井海星『傷口と包帯』（講談社「月マガ基地」連載） / 大山夏輝",
-    "link": "https://bgm.tv/subject/668211"
+    "mediaType": "tv",
+    "rating": "0.0",
+    "description": "在关东地区占有一席之地的黑道组织“鹫巢组”的老大，指派少主切谷负责照顾自己的女儿。然而，这位大小姐理世，竟有着会因“脆弱”而感到兴奋的特殊癖好，也就是所谓的“恋弱癖”！\n\n“让我多看看你脆弱的一面。”——这是一个关于每个人身上都有的“癖好”，以及伤痛与爱的故事。",
+    "link": null,
+    "tmdb_id": "328525",
+    "tmdb_site_id": "tv/328525",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [
+      "JP"
+    ],
+    "tmdb_source": "tmdb_api"
   },
   {
     "id": "46195/season/0/episode/22",
