@@ -60,6 +60,26 @@
     "bgm_weekday_id": 5
   },
   {
+    "id": "337195",
+    "type": "tmdb",
+    "title": "しろたん",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/62/0c/637206_BoQXi.jpg",
+    "releaseDate": "2026-10-03",
+    "mediaType": "tv",
+    "rating": "5.5",
+    "description": "[星期六]",
+    "link": null,
+    "bgm_id": "637206",
+    "bgm_score": 5.5,
+    "bgm_rating_total": 6,
+    "bgm_weekday_id": 6,
+    "tmdb_id": "337195",
+    "tmdb_site_id": "tv/337195",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
     "id": "717907",
     "type": "link",
     "title": "世界计划 缤纷舞台！ feat. 初音未来 6周年纪念曲『Emerald』2DMV",
@@ -75,26 +95,6 @@
     "bgm_weekday_id": 6
   },
   {
-    "id": "337195",
-    "type": "tmdb",
-    "title": "しろたん",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/62/0c/637206_BoQXi.jpg",
-    "releaseDate": "2026-10-03",
-    "mediaType": "tv",
-    "rating": "5.6",
-    "description": "[星期六]",
-    "link": null,
-    "bgm_id": "637206",
-    "bgm_score": 5.6,
-    "bgm_rating_total": 5,
-    "bgm_weekday_id": 6,
-    "tmdb_id": "337195",
-    "tmdb_site_id": "tv/337195",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
     "id": "708612",
     "type": "link",
     "title": "黑暗召唤师在地下恋爱中 迷你动画剧场",
@@ -106,7 +106,7 @@
     "link": "http://bgm.tv/subject/708612",
     "bgm_id": "708612",
     "bgm_score": 5.0,
-    "bgm_rating_total": 5,
+    "bgm_rating_total": 6,
     "bgm_weekday_id": 7
   },
   {
@@ -185,6 +185,21 @@
     "bgm_weekday_id": 5
   },
   {
+    "id": "654678",
+    "type": "link",
+    "title": "屁屁侦探 第11季",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/8d/0c/654678_mR190.jpg",
+    "releaseDate": "2026-10-03",
+    "mediaType": "anime",
+    "rating": "5.0",
+    "description": "[星期六]",
+    "link": "http://bgm.tv/subject/654678",
+    "bgm_id": "654678",
+    "bgm_score": 5.0,
+    "bgm_rating_total": 1,
+    "bgm_weekday_id": 6
+  },
+  {
     "id": "733809",
     "type": "link",
     "title": "Vikings Versus Cannibals",
@@ -233,21 +248,6 @@
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "654678",
-    "type": "link",
-    "title": "屁屁侦探 第11季",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/8d/0c/654678_mR190.jpg",
-    "releaseDate": "2026-10-03",
-    "mediaType": "anime",
-    "rating": "N/A",
-    "description": "[星期六]",
-    "link": "http://bgm.tv/subject/654678",
-    "bgm_id": "654678",
-    "bgm_score": 0,
-    "bgm_rating_total": 0,
-    "bgm_weekday_id": 6
   },
   {
     "id": "337260",

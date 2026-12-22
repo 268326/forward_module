@@ -31,7 +31,7 @@
     "link": null,
     "bgm_id": "471844",
     "bgm_score": 5.4,
-    "bgm_rating_total": 72,
+    "bgm_rating_total": 73,
     "bgm_weekday_id": 3,
     "tmdb_id": "230050",
     "tmdb_site_id": "tv/230050/season/2",
@@ -81,12 +81,12 @@
     "posterPath": "http://lain.bgm.tv/pic/cover/l/44/89/707667_JL0l8.jpg",
     "releaseDate": "2026-10-05",
     "mediaType": "anime",
-    "rating": "6.1",
+    "rating": "6.0",
     "description": "[星期一]",
     "link": "http://bgm.tv/subject/707667",
     "bgm_id": "707667",
-    "bgm_score": 6.1,
-    "bgm_rating_total": 26,
+    "bgm_score": 6.0,
+    "bgm_rating_total": 28,
     "bgm_weekday_id": 1
   },
   {
@@ -120,6 +120,21 @@
     "bgm_weekday_id": 3
   },
   {
+    "id": "710874",
+    "type": "link",
+    "title": "宝可梦动画图鉴 第六季 云岫寻踪",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/75/89/710874_99X5Q.jpg",
+    "releaseDate": "2026-10-12",
+    "mediaType": "anime",
+    "rating": "5.2",
+    "description": "[星期一]",
+    "link": "http://bgm.tv/subject/710874",
+    "bgm_id": "710874",
+    "bgm_score": 5.2,
+    "bgm_rating_total": 5,
+    "bgm_weekday_id": 1
+  },
+  {
     "id": "705980",
     "type": "link",
     "title": "熊出没之神奇宝物 第二季",
@@ -148,21 +163,6 @@
     "bgm_score": 7.0,
     "bgm_rating_total": 5,
     "bgm_weekday_id": 4
-  },
-  {
-    "id": "710874",
-    "type": "link",
-    "title": "宝可梦动画图鉴 第六季 云岫寻踪",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/75/89/710874_99X5Q.jpg",
-    "releaseDate": "2026-10-12",
-    "mediaType": "anime",
-    "rating": "5.3",
-    "description": "[星期一]",
-    "link": "http://bgm.tv/subject/710874",
-    "bgm_id": "710874",
-    "bgm_score": 5.3,
-    "bgm_rating_total": 4,
-    "bgm_weekday_id": 1
   },
   {
     "id": "337456",
