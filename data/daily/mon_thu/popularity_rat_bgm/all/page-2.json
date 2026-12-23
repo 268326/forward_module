@@ -1,5 +1,20 @@
 [
   {
+    "id": "577237",
+    "type": "link",
+    "title": "仙逆剧场版 弑仙之战",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/33/a4/577237_F15fl.jpg",
+    "releaseDate": "2026-10-01",
+    "mediaType": "anime",
+    "rating": "6.0",
+    "description": "[星期四]",
+    "link": "http://bgm.tv/subject/577237",
+    "bgm_id": "577237",
+    "bgm_score": 6.0,
+    "bgm_rating_total": 78,
+    "bgm_weekday_id": 4
+  },
+  {
     "id": "297903",
     "type": "tmdb",
     "title": "PSYREN -决战游戏-",
@@ -16,26 +31,6 @@
     "tmdb_id": "297903",
     "tmdb_site_id": "tv/297903",
     "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "230050",
-    "type": "tmdb",
-    "title": "归还者的魔法要特别 第二季",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/1d/7c/471844_5G6H8.jpg",
-    "releaseDate": "2026-10-07",
-    "mediaType": "tv",
-    "rating": "5.4",
-    "description": "[星期三]",
-    "link": null,
-    "bgm_id": "471844",
-    "bgm_score": 5.4,
-    "bgm_rating_total": 73,
-    "bgm_weekday_id": 3,
-    "tmdb_id": "230050",
-    "tmdb_site_id": "tv/230050/season/2",
-    "tmdb_season_number": 2,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
   },
