@@ -56,12 +56,12 @@
     "posterPath": "http://lain.bgm.tv/pic/cover/l/cb/da/700678_4sTY4.jpg",
     "releaseDate": "2026-10-09",
     "mediaType": "anime",
-    "rating": "7.0",
+    "rating": "6.9",
     "description": "[星期五]",
     "link": "http://bgm.tv/subject/700678",
     "bgm_id": "700678",
-    "bgm_score": 7.0,
-    "bgm_rating_total": 18,
+    "bgm_score": 6.9,
+    "bgm_rating_total": 19,
     "bgm_weekday_id": 5
   },
   {
@@ -108,6 +108,26 @@
     "bgm_score": 3.9,
     "bgm_rating_total": 10,
     "bgm_weekday_id": 1
+  },
+  {
+    "id": "337195",
+    "type": "tmdb",
+    "title": "しろたん",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/62/0c/637206_BoQXi.jpg",
+    "releaseDate": "2026-10-03",
+    "mediaType": "tv",
+    "rating": "5.6",
+    "description": "[星期六]",
+    "link": null,
+    "bgm_id": "637206",
+    "bgm_score": 5.6,
+    "bgm_rating_total": 8,
+    "bgm_weekday_id": 6,
+    "tmdb_id": "337195",
+    "tmdb_site_id": "tv/337195",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "665014",
@@ -183,26 +203,6 @@
     "bgm_score": 6.5,
     "bgm_rating_total": 6,
     "bgm_weekday_id": 5
-  },
-  {
-    "id": "337195",
-    "type": "tmdb",
-    "title": "しろたん",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/62/0c/637206_BoQXi.jpg",
-    "releaseDate": "2026-10-03",
-    "mediaType": "tv",
-    "rating": "5.5",
-    "description": "[星期六]",
-    "link": null,
-    "bgm_id": "637206",
-    "bgm_score": 5.5,
-    "bgm_rating_total": 6,
-    "bgm_weekday_id": 6,
-    "tmdb_id": "337195",
-    "tmdb_site_id": "tv/337195",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
   },
   {
     "id": "717907",
@@ -360,18 +360,23 @@
     "bgm_weekday_id": 6
   },
   {
-    "id": "716251",
-    "type": "link",
-    "title": "【活動記録】間章 Dream Interlude「陽ノ下に咲く蓮」（蓮ノ空女学院スクールアイドルクラブ）",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/39/20/716251_y0b05.jpg",
+    "id": "315682",
+    "type": "tmdb",
+    "title": "啵普与帕噗与珀尔嗒",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/df/29/635258_JqFf3.jpg",
     "releaseDate": "2026-10-04",
-    "mediaType": "anime",
-    "rating": "5.0",
+    "mediaType": "tv",
+    "rating": "7.0",
     "description": "[星期日]",
-    "link": "http://bgm.tv/subject/716251",
-    "bgm_id": "716251",
-    "bgm_score": 5.0,
+    "link": null,
+    "bgm_id": "635258",
+    "bgm_score": 7.0,
     "bgm_rating_total": 2,
-    "bgm_weekday_id": 7
+    "bgm_weekday_id": 7,
+    "tmdb_id": "315682",
+    "tmdb_site_id": "tv/315682",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   }
 ]
