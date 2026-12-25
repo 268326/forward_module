@@ -1,21 +1,5 @@
 [
   {
-    "id": "334504",
-    "type": "tmdb",
-    "title": "不擅交际的未亡人雪女与诅咒戒指",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/af/7e/656083_B22Yt.jpg",
-    "releaseDate": "2026-10-04",
-    "mediaType": "tv",
-    "rating": "5.3",
-    "description": "8话 /  2026年10月4日 / ぷぅ崎ぷぅ奈",
-    "link": null,
-    "tmdb_id": "334504",
-    "tmdb_site_id": "tv/334504",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
     "id": "259140/season/1/episode/25",
     "type": "tmdb",
     "title": "乱马1/2 第三季",
@@ -43,6 +27,22 @@
     "link": null,
     "tmdb_id": "283692",
     "tmdb_site_id": "tv/283692",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
+    "id": "334504",
+    "type": "tmdb",
+    "title": "不擅交际的未亡人雪女与诅咒戒指",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/af/7e/656083_B22Yt.jpg",
+    "releaseDate": "2026-10-04",
+    "mediaType": "tv",
+    "rating": "5.3",
+    "description": "8话 /  2026年10月4日 / ぷぅ崎ぷぅ奈",
+    "link": null,
+    "tmdb_id": "334504",
+    "tmdb_site_id": "tv/334504",
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
@@ -112,6 +112,24 @@
     "tmdb_source": "bangumi_data"
   },
   {
+    "id": "339929",
+    "type": "tmdb",
+    "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
+    "posterPath": "https://image.tmdb.org/t/p/w500/spiN8xJ8chwK4PnCBYpmwFvsYGG.jpg",
+    "releaseDate": "2027-01-08",
+    "mediaType": "tv",
+    "rating": "0.0",
+    "description": "2027年1月8日 / 柿本広大 / 信澤収、もちぶよ；动画人设：茶之原拓也、八森優香、Shin Joseph",
+    "link": null,
+    "tmdb_id": "339929",
+    "tmdb_site_id": "tv/339929",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [
+      "JP"
+    ],
+    "tmdb_source": "tmdb_api"
+  },
+  {
     "id": "73223",
     "type": "tmdb",
     "title": "黑色五叶草 第二季",
@@ -126,17 +144,6 @@
     "tmdb_season_number": 2,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "593863",
-    "type": "link",
-    "title": "罗小黑战记 学前篇",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/86/cd/593863_7u0XX.jpg",
-    "releaseDate": "2026-10-30",
-    "mediaType": "anime",
-    "rating": "7.7",
-    "description": "6话 /  2026年10月30日 / 呆尾(周达炜) / 小黄(黄黎婕)、小鳄鱼、毛獭、波波",
-    "link": "https://bgm.tv/subject/593863"
   },
   {
     "id": "288588",
@@ -171,22 +178,15 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "339929",
-    "type": "tmdb",
-    "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
-    "posterPath": "https://image.tmdb.org/t/p/w500/spiN8xJ8chwK4PnCBYpmwFvsYGG.jpg",
-    "releaseDate": "2027-01-08",
-    "mediaType": "tv",
-    "rating": "0.0",
-    "description": "2027年1月8日 / 柿本広大 / 信澤収、もちぶよ；动画人设：茶之原拓也、八森優香、Shin Joseph",
-    "link": null,
-    "tmdb_id": "339929",
-    "tmdb_site_id": "tv/339929",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "JP"
-    ],
-    "tmdb_source": "tmdb_api"
+    "id": "593863",
+    "type": "link",
+    "title": "罗小黑战记 学前篇",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/86/cd/593863_7u0XX.jpg",
+    "releaseDate": "2026-10-30",
+    "mediaType": "anime",
+    "rating": "7.7",
+    "description": "6话 /  2026年10月30日 / 呆尾(周达炜) / 小黄(黄黎婕)、小鳄鱼、毛獭、波波",
+    "link": "https://bgm.tv/subject/593863"
   },
   {
     "id": "207347/season/1/episode/26",
@@ -203,6 +203,43 @@
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
+  },
+  {
+    "id": "296551",
+    "type": "tmdb",
+    "title": "平屋小品",
+    "posterPath": "https://image.tmdb.org/t/p/w500/cT1ocew0MU22bvFxan1k0jsrO4i.jpg",
+    "releaseDate": "2027-01-09",
+    "mediaType": "tv",
+    "rating": "0.0",
+    "description": "在东京打工的弘人，机缘巧合下结识了一位孤僻老婆婆。老婆婆因心肌梗塞去世后，将自己的平屋小屋留给了与她意气相投的弘人，从而展开一段充满温情与日常气息的生活故事。",
+    "link": null,
+    "tmdb_id": "296551",
+    "tmdb_site_id": "tv/296551",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [
+      "US",
+      "JP"
+    ],
+    "tmdb_source": "tmdb_api"
+  },
+  {
+    "id": "261305",
+    "type": "tmdb",
+    "title": "火旺",
+    "posterPath": "https://image.tmdb.org/t/p/w500/wykPq7U3KZoeE1G1qp6Ub3KynQg.jpg",
+    "releaseDate": "2026-12-05",
+    "mediaType": "tv",
+    "rating": "8.7",
+    "description": "改编自另类修仙小说《道诡异仙》。诡异的天道，异常的仙佛，是真？是假？ 陷入迷惘的李火旺无法分辨。",
+    "link": null,
+    "tmdb_id": "261305",
+    "tmdb_site_id": "tv/261305",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [
+      "CN"
+    ],
+    "tmdb_source": "tmdb_api"
   },
   {
     "id": "296286",
@@ -237,24 +274,6 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "261305",
-    "type": "tmdb",
-    "title": "火旺",
-    "posterPath": "https://image.tmdb.org/t/p/w500/wykPq7U3KZoeE1G1qp6Ub3KynQg.jpg",
-    "releaseDate": "2026-12-05",
-    "mediaType": "tv",
-    "rating": "8.7",
-    "description": "改编自另类修仙小说《道诡异仙》。诡异的天道，异常的仙佛，是真？是假？ 陷入迷惘的李火旺无法分辨。",
-    "link": null,
-    "tmdb_id": "261305",
-    "tmdb_site_id": "tv/261305",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "CN"
-    ],
-    "tmdb_source": "tmdb_api"
-  },
-  {
     "id": "24835",
     "type": "tmdb",
     "title": "CLANNAD",
@@ -266,22 +285,6 @@
     "link": null,
     "tmdb_id": "24835",
     "tmdb_site_id": "tv/24835",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "283905",
-    "type": "tmdb",
-    "title": "上伊那牡丹，酒醉身姿似百合花般",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/30/1b/543360_Ru78k.jpg",
-    "releaseDate": "2026-04-10",
-    "mediaType": "tv",
-    "rating": "7.1",
-    "description": "12话 /  2026年4月10日 / 佐久間貴史 / 塀（秋田書店「チャンピオンクロス」連載） / 吉成鋼",
-    "link": null,
-    "tmdb_id": "283905",
-    "tmdb_site_id": "tv/283905",
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
@@ -303,6 +306,22 @@
     "tmdb_source": "bangumi_data"
   },
   {
+    "id": "283905",
+    "type": "tmdb",
+    "title": "上伊那牡丹，酒醉身姿似百合花般",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/30/1b/543360_Ru78k.jpg",
+    "releaseDate": "2026-04-10",
+    "mediaType": "tv",
+    "rating": "7.1",
+    "description": "12话 /  2026年4月10日 / 佐久間貴史 / 塀（秋田書店「チャンピオンクロス」連載） / 吉成鋼",
+    "link": null,
+    "tmdb_id": "283905",
+    "tmdb_site_id": "tv/283905",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
     "id": "117120",
     "type": "tmdb",
     "title": "感谢对战。 ～大小姐才不玩格斗游戏～",
@@ -317,6 +336,24 @@
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
+  },
+  {
+    "id": "284751",
+    "type": "tmdb",
+    "title": "在意的人不是他",
+    "posterPath": "https://image.tmdb.org/t/p/w500/iSLLR48JEorGHjmKwMyeBL0ljju.jpg",
+    "releaseDate": "2027-01-08",
+    "mediaType": "tv",
+    "rating": "0.0",
+    "description": "2027年1月8日 / 石浜真史 / 新井すみこ(キトラ/KADOKAWA刊) / 平山寛菜",
+    "link": null,
+    "tmdb_id": "284751",
+    "tmdb_site_id": "tv/284751",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [
+      "JP"
+    ],
+    "tmdb_source": "tmdb_api"
   },
   {
     "id": "241535",
@@ -335,53 +372,18 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "296551",
+    "id": "206630",
     "type": "tmdb",
-    "title": "平屋小品",
-    "posterPath": "https://image.tmdb.org/t/p/w500/cT1ocew0MU22bvFxan1k0jsrO4i.jpg",
-    "releaseDate": "2027-01-09",
-    "mediaType": "tv",
-    "rating": "0.0",
-    "description": "在东京打工的弘人，机缘巧合下结识了一位孤僻老婆婆。老婆婆因心肌梗塞去世后，将自己的平屋小屋留给了与她意气相投的弘人，从而展开一段充满温情与日常气息的生活故事。",
-    "link": null,
-    "tmdb_id": "296551",
-    "tmdb_site_id": "tv/296551",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "US",
-      "JP"
-    ],
-    "tmdb_source": "tmdb_api"
-  },
-  {
-    "id": "309974",
-    "type": "tmdb",
-    "title": "与奔驰于透明之夜的你，谈一场看不见的恋爱。",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/71/44/607340_n8Rrl.jpg",
-    "releaseDate": "2026-07-06",
-    "mediaType": "tv",
-    "rating": "7.3",
-    "description": "12话 /  2026年7月6日 / 吉崎譲 / 志馬なにがし(GA文庫/SBクリエイティブ刊) / 澤田慶宏、石井優月、安本朱希(3,6,9-11)",
-    "link": null,
-    "tmdb_id": "309974",
-    "tmdb_site_id": "tv/309974",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "323937",
-    "type": "tmdb",
-    "title": "兽王武神丹帝拜恩",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/3b/a5/657778_7HXP5.jpg",
+    "title": "佐佐木与文鸟小哔 第二季",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/fc/aa/486456_XO5B0.jpg",
     "releaseDate": "2026-10-07",
     "mediaType": "tv",
     "rating": "5.8",
-    "description": "12话 /  2026年10月7日 / 曹毅 / グッドスマイルカンパニー[Good Smile Company]・ライデンフィルム / robin",
+    "description": "12话 /  2026年10月7日 / 伊部勇志 / ぶんころり (MF文庫J刊) / 仲敷沙織",
     "link": null,
-    "tmdb_id": "323937",
-    "tmdb_site_id": "tv/323937",
-    "tmdb_season_number": null,
+    "tmdb_id": "206630",
+    "tmdb_site_id": "tv/206630/season/2",
+    "tmdb_season_number": 2,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
   }
