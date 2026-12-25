@@ -102,7 +102,7 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/ec/32/530104_8pzHh.jpg",
     "releaseDate": "2026-09-27",
     "mediaType": "tv",
-    "rating": "5.2",
+    "rating": "5.1",
     "description": "12话 /  2026年9月27日 / 加戸誉夫 / 未来人A『転生貴族、鑑定スキルで成り上がる〜弱小領地を受け継いだので、優秀な人材を増やしていたら、最強領地になってた〜』（講談社「Kラノベブックス」刊）；漫画：井上菜摘 （講談社「マガジンポケット」連載） / 八尋裕子",
     "link": null,
     "tmdb_id": "237150/season/1/episode/25",
@@ -225,7 +225,7 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/5c/04/621108_guUyJ.jpg",
     "releaseDate": "2026-10-09",
     "mediaType": "tv",
-    "rating": "5.1",
+    "rating": "5.0",
     "description": "12话 /  2026年10月9日 / 亀井隆広 / 橘オレコ（小学館「マンガワンコミックス」刊） / 愛敬由紀子",
     "link": null,
     "tmdb_id": "320909",
@@ -267,15 +267,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "694505",
-    "type": "link",
+    "id": "345018",
+    "type": "tmdb",
     "title": "小红帽，在旅途中遇见尸体",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/0a/f5/694505_vEeF7.jpg",
     "releaseDate": "2027-01-11",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "",
     "description": "2027年1月11日 / 川崎逸朗 / 青柳碧人（双葉文庫） / 八尋裕子",
-    "link": "https://bgm.tv/subject/694505"
+    "link": null,
+    "tmdb_id": "345018",
+    "tmdb_site_id": "tv/345018",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "95479/season/1/episode/25",
@@ -297,19 +302,17 @@
     "id": "306231",
     "type": "tmdb",
     "title": "既然要画恋爱漫画",
-    "posterPath": "https://image.tmdb.org/t/p/w500/xZilnGgV97ZS7GcpOJQBX4eNAnG.jpg",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/de/a3/609634_k45S9.jpg",
     "releaseDate": "2027-01-08",
     "mediaType": "tv",
-    "rating": "0.0",
-    "description": "无比热爱二次元的上原同学，梦想是成为一名漫画家。然而，他向编辑部投稿的恋爱喜剧漫画却被以“恋爱缺乏真实感”为由一口回绝，深受打击……就在他想要放弃梦想的时候，原稿却不小心被同班的辣妹——宫本仁衣奈看到了。原以为她只是个光鲜亮丽的辣妹，没想到仁衣奈心里藏着的梦想，竟然也是成为一名漫画家。“这简直就是命中注定嘛！你要不要和我交往试试！？”就这样，为了画好漫画，一场“秘密的模拟恋爱”拉开了帷幕……！？\n\n本该毫无交集的两人因此相遇，一段未知的青春物语开始转动！梦想×青春，王道恋爱喜剧，正式开幕！！",
+    "rating": "",
+    "description": "2027年1月8日 / 石川俊介 / 高畑弓；作画：蒲夕二（白泉社「ヤングアニマル」連載） / 中川洋未",
     "link": null,
     "tmdb_id": "306231",
     "tmdb_site_id": "tv/306231",
     "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "JP"
-    ],
-    "tmdb_source": "tmdb_api"
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "311073",

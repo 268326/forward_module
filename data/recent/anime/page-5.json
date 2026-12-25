@@ -283,15 +283,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "665415",
-    "type": "link",
+    "id": "327489",
+    "type": "tmdb",
     "title": "蝙蝠杀手",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/aa/c3/665415_qBn11.jpg",
     "releaseDate": "2027-01-09",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "",
     "description": "2027年1月9日 / 浅見松雄 / よしむらかな（掲載「ヤングガンガン」スクウェア・エニックス刊」）Young Gangan Comics / SQUARE ENIX / 立石聖",
-    "link": "https://bgm.tv/subject/665415"
+    "link": null,
+    "tmdb_id": "327489",
+    "tmdb_site_id": "tv/327489",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "64492",
@@ -348,7 +353,7 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/ec/2f/654294_ckrD9.jpg",
     "releaseDate": "2026-10-08",
     "mediaType": "tv",
-    "rating": "5.2",
+    "rating": "5.1",
     "description": "12话 /  2026年10月8日 / たかたまさひろ / 御子柴奈々『冰剣の魔術師が世界を統べる 世界最強の魔術師である少年は、魔術学院に入学する』（講談社ラノベ文庫刊） / 川元まりこ",
     "link": null,
     "tmdb_id": "200777",

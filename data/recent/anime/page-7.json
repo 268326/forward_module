@@ -64,26 +64,36 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "618527",
-    "type": "link",
+    "id": "63926/season/3/episode/13",
+    "type": "tmdb",
     "title": "一拳超人 第三季 第2部分",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/a3/8b/618527_zZ6hN.jpg",
     "releaseDate": "2027-01-09",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "",
     "description": "13话 /  2027年1月9日 / 永居慎平 / ONE・村田雄介（集英社「となりのヤングジャンプ」連載） / 久保田誓、黒田新次郎、白川亮介",
-    "link": "https://bgm.tv/subject/618527"
+    "link": null,
+    "tmdb_id": "63926/season/3/episode/13",
+    "tmdb_site_id": "tv/63926/season/3/episode/13",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
-    "id": "707262",
-    "type": "link",
+    "id": "298754",
+    "type": "tmdb",
     "title": "只狼：永不言败 TV版",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/8f/22/707262_BFJZ6.jpg",
     "releaseDate": "2027-01-06",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "",
     "description": "8话 /  2027年1月6日",
-    "link": "https://bgm.tv/subject/707262"
+    "link": null,
+    "tmdb_id": "298754",
+    "tmdb_site_id": "tv/298754",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "30991",

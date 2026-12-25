@@ -291,20 +291,18 @@
   {
     "id": "314118",
     "type": "tmdb",
-    "title": "一式警花动了恋心。",
-    "posterPath": "https://image.tmdb.org/t/p/w500/w6OCx3CBgHVHXiVfM5VV9pCeuEa.jpg",
+    "title": "一式小姐想要知晓恋爱。",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/a3/f9/598013_5Yq45.jpg",
     "releaseDate": "2027-01-07",
     "mediaType": "tv",
-    "rating": "0.0",
-    "description": "通过跳级以首席身份从大学毕业，年仅17岁就担任\"现代犯罪应对特别搜查本部\"警部的一式琳奈。她头脑明晰、冷静沉着，人称\"钢铁\"。本该是与浪漫世界无缘的存在……本应是如此。\n\n然而，每当和作为调查协助者的\"废柴侦探\"六反田明士在一起时，心跳加速、手忙脚乱……原因不明的心悸便不断加剧！即便如此，依然想保持\"钢铁\"形象的琳奈，明士向她提出了这样的建议——\"要不要……和我交往试试看？\"\n\n为了查明心悸的原因，两人决定以秘密的\"模拟情侣\"身份开始交往……！？同为恋爱初学者的两人，将挑战名为\"初恋\"的难案！一段学会恋爱的超甜恋爱喜剧，开幕！",
+    "rating": "",
+    "description": "12话 /  2027年1月7日 / 駒井一也 / あららぎあゆね（KADOKAWA「月刊少年エース」連載） / 濱口頌平",
     "link": null,
     "tmdb_id": "314118",
     "tmdb_site_id": "tv/314118",
     "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "JP"
-    ],
-    "tmdb_source": "tmdb_api"
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "712000",

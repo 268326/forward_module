@@ -288,15 +288,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "616760",
-    "type": "link",
+    "id": "315880",
+    "type": "tmdb",
     "title": "坂本日常 第二季",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/99/e4/616760_x9Xe3.jpg",
     "releaseDate": "2027-01-18",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "7.3",
     "description": "2027年1月18日 / 中島大輔 / 鈴木祐斗（集英社「週刊少年ジャンプ」連載） / 森山洋",
-    "link": "https://bgm.tv/subject/616760"
+    "link": null,
+    "tmdb_id": "315880",
+    "tmdb_site_id": "tv/315880/season/2",
+    "tmdb_season_number": 2,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "69367",

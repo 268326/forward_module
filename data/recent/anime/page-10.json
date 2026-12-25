@@ -3,19 +3,17 @@
     "id": "342820",
     "type": "tmdb",
     "title": "笔、手铐和事实婚",
-    "posterPath": "https://image.tmdb.org/t/p/w500/yqHpRCO21fHKKkMWs69GXoE6t0W.jpg",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/a1/87/642052_ckSTv.jpg",
     "releaseDate": "2027-01-09",
     "mediaType": "tv",
-    "rating": "0.0",
-    "description": "四十岁的中年刑警切鲛锐二，在某个案件现场遇见了完全不开口说话的神秘女高中生栀子鸫。切鲛看到鶇用画得超烂的图画接连揭穿案件真相，感到震惊不已，而这时鸫竟突然向切鲛求婚。这场赌上他刑警生涯、却又无法逃避的“事实婚姻”，最终会如何发展？老少配悬疑恋爱喜剧登场！",
+    "rating": "",
+    "description": "2027年1月9日 / 椹木伸一；作画：ガス山タンク",
     "link": null,
     "tmdb_id": "342820",
     "tmdb_site_id": "tv/342820",
     "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "JP"
-    ],
-    "tmdb_source": "tmdb_api"
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "320377",
@@ -101,19 +99,17 @@
     "id": "328525",
     "type": "tmdb",
     "title": "伤口与绷带",
-    "posterPath": "https://image.tmdb.org/t/p/w500/mbU7JEQWGI1waT63pTltZ8nQ5wU.jpg",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/5e/4c/668211_D5oww.jpg",
     "releaseDate": "2027-01-09",
     "mediaType": "tv",
-    "rating": "0.0",
-    "description": "在关东地区占有一席之地的黑道组织“鹫巢组”的老大，指派少主切谷负责照顾自己的女儿。然而，这位大小姐理世，竟有着会因“脆弱”而感到兴奋的特殊癖好，也就是所谓的“恋弱癖”！\n\n“让我多看看你脆弱的一面。”——这是一个关于每个人身上都有的“癖好”，以及伤痛与爱的故事。",
+    "rating": "",
+    "description": "2027年1月9日 / 石田美由紀 / 七井海星『傷口と包帯』（講談社「月マガ基地」連載） / 大山夏輝",
     "link": null,
     "tmdb_id": "328525",
     "tmdb_site_id": "tv/328525",
     "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "JP"
-    ],
-    "tmdb_source": "tmdb_api"
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "259140",
@@ -311,19 +307,17 @@
     "id": "285623",
     "type": "tmdb",
     "title": "巨人大小姐",
-    "posterPath": "https://image.tmdb.org/t/p/w500/vz62XxCwIzB0ZeB1QTuXIMkYQHu.jpg",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/64/f6/541410_Lua9a.jpg",
     "releaseDate": "2027-01-11",
     "mediaType": "tv",
-    "rating": "0.0",
+    "rating": "",
     "description": "2027年1月11日 / 博史池畠 / 肉村Q「ジャイアントお嬢様」（小学館「サンデーうぇぶりSSC」刊） / 満田一",
     "link": null,
     "tmdb_id": "285623",
     "tmdb_site_id": "tv/285623",
     "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "JP"
-    ],
-    "tmdb_source": "tmdb_api"
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "61379",

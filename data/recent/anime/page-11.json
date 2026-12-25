@@ -99,19 +99,17 @@
     "id": "324599",
     "type": "tmdb",
     "title": "茉莉花官吏传",
-    "posterPath": "https://image.tmdb.org/t/p/w500/uVtHZTdRxFJ7fSeyh5Eeu015boy.jpg",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/6d/d9/590392_4QbnQ.jpg",
     "releaseDate": "2027-01-05",
     "mediaType": "tv",
-    "rating": "0.0",
-    "description": "　　后宫女官茉莉花有一个小小的特长“记忆力特别好”\n\n　　某天她被安排担任名门子弟的相亲练习对象\n\n　　然而出现在现场的，却是一直想体验相亲的皇\n\n　　帝一一珀阳\n\n　　更令茉莉花意外的是，珀阳对她的特长十分满意竟然说道：“那就先去通过科举考试吧.....”",
+    "rating": "",
+    "description": "13话 /  2027年1月5日 / 中澤勇一 / 石田リンネ（ビーズログ文庫刊） / 猪瀬愛美",
     "link": null,
     "tmdb_id": "324599",
     "tmdb_site_id": "tv/324599",
     "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "JP"
-    ],
-    "tmdb_source": "tmdb_api"
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "138357",
@@ -162,15 +160,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "638773",
-    "type": "link",
+    "id": "318311",
+    "type": "tmdb",
     "title": "LoveLive！莲之空女学院学园偶像俱乐部",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/2f/34/638773_4I364.jpg",
     "releaseDate": "2027-01-10",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "",
     "description": "7话 /  2027年1月10日 / 黒崎豪 / 矢立肇 / 飯塚晴子",
-    "link": "https://bgm.tv/subject/638773"
+    "link": null,
+    "tmdb_id": "318311",
+    "tmdb_site_id": "tv/318311",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "288551",

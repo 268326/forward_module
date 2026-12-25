@@ -16,15 +16,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "561171",
-    "type": "link",
+    "id": "327596",
+    "type": "tmdb",
     "title": "通过扭蛋增加同伴 建立最强美少女军团",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/79/d2/561171_AWaJJ.jpg",
     "releaseDate": "2027-01-07",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "",
     "description": "2027年1月7日 / 浅見隆司 / ちんくるり / 鈴木美音織",
-    "link": "https://bgm.tv/subject/561171"
+    "link": null,
+    "tmdb_id": "327596",
+    "tmdb_site_id": "tv/327596",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "37867",
@@ -62,19 +67,17 @@
     "id": "298802",
     "type": "tmdb",
     "title": "结界师的一轮华",
-    "posterPath": "https://image.tmdb.org/t/p/w500/6piBrupUEawkENh3xq9nA0uEdlf.jpg",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/1b/83/579425_SEBA8.jpg",
     "releaseDate": "2027-01-06",
     "mediaType": "tv",
-    "rating": "0.0",
-    "description": "自远古以来，五大柱石保护日本不受外敌侵犯。十八岁的一濑华，出生於守护柱石的术者旁系分家，但她总被拿来与优秀的双胞胎姐姐比较，遭到轻蔑与欺凌。某天，属於她的强大力量突然觉醒，但希望过著宁静生活的华选择隐藏自己的力量，不料，这份力量被本家的年轻新任家主一之宫朔发现，朔强逼华与他结婚，成为有期限的契约新娘。  虽然遇到不少考验，但在朔的身边，华也逐渐释放出真正的自己……？",
+    "rating": "",
+    "description": "2027年1月6日 / 喜多幡徹 / クレハ（『結界師の一輪華』角川文庫刊）；漫画：おだやか（B's-LOG COMICS刊） / 村山未菜美",
     "link": null,
     "tmdb_id": "298802",
     "tmdb_site_id": "tv/298802",
     "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "JP"
-    ],
-    "tmdb_source": "tmdb_api"
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "46414",

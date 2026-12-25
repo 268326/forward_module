@@ -175,15 +175,20 @@
     "tmdb_source": "tmdb_api"
   },
   {
-    "id": "576533",
-    "type": "link",
+    "id": "329098",
+    "type": "tmdb",
     "title": "残月下的梅赛德斯",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/e6/42/576533_w4M28.jpg",
     "releaseDate": "2027-01-10",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "",
     "description": "2027年1月10日 / 杉島邦久 / 炎頭 / 承山菜美",
-    "link": "https://bgm.tv/subject/576533"
+    "link": null,
+    "tmdb_id": "329098",
+    "tmdb_site_id": "tv/329098",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "87432",

@@ -306,15 +306,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "658909",
-    "type": "link",
+    "id": "325101",
+    "type": "tmdb",
     "title": "爱情接合器",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/8c/f7/658909_322Vb.jpg",
     "releaseDate": "2027-01-09",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "",
     "description": "2027年1月9日 / 上野壮大 / 最富キョウスケ（小学館「ベツコミフラワーコミックス」刊） / 村上彩香",
-    "link": "https://bgm.tv/subject/658909"
+    "link": null,
+    "tmdb_id": "325101",
+    "tmdb_site_id": "tv/325101",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "67676",

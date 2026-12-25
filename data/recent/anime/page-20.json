@@ -283,15 +283,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "622045",
-    "type": "link",
+    "id": "312047",
+    "type": "tmdb",
     "title": "与可爱剑圣女师傅的幸福同居生活",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/ae/de/622045_1ASCy.jpg",
     "releaseDate": "2027-01-03",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "",
     "description": "2027年1月3日 / 西田正義 / ケンノジ／R_りんご（WebComicアパンダ編集部／KADOKAWA刊） / 田中一朗",
-    "link": "https://bgm.tv/subject/622045"
+    "link": null,
+    "tmdb_id": "312047",
+    "tmdb_site_id": "tv/312047",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "212162",

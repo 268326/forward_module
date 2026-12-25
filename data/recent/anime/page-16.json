@@ -283,15 +283,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "639020",
-    "type": "link",
+    "id": "238843",
+    "type": "tmdb",
     "title": "杀手寓言 第二季",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/ca/6e/639020_3aZdJ.jpg",
     "releaseDate": "2027-01-09",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "",
     "description": "2027年1月9日 / 南勝久（講談社「ヤングマガジン」掲載）",
-    "link": "https://bgm.tv/subject/639020"
+    "link": null,
+    "tmdb_id": "238843",
+    "tmdb_site_id": "tv/238843/season/2",
+    "tmdb_season_number": 2,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "599894",

@@ -16,15 +16,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "668372",
-    "type": "link",
+    "id": "329093",
+    "type": "tmdb",
     "title": "虎鸫 -TSUGUMI PROJECT-",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/79/49/668372_6K88Z.jpg",
     "releaseDate": "2027-01-07",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "",
     "description": "2027年1月7日 / 入江泰浩 / ippatu（講談社「ヤングマガジン」所載）Originally published by Ki-oon / 岸田隆宏",
-    "link": "https://bgm.tv/subject/668372"
+    "link": null,
+    "tmdb_id": "329093",
+    "tmdb_site_id": "tv/329093",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "86031",

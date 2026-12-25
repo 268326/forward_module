@@ -43,15 +43,20 @@
     "link": "https://bgm.tv/subject/389474"
   },
   {
-    "id": "638290",
-    "type": "link",
+    "id": "208493",
+    "type": "tmdb",
     "title": "在异世界获得超强能力的我，在现实世界照样无敌～等级提升改变人生命运～ 第二季",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/ac/eb/638290_9reL4.jpg",
     "releaseDate": "2027-01-12",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "",
     "description": "12话 /  2027年1月12日 / 板垣伸 / 美紅（株式会社KADOKAWA ファンタジア文庫刊）",
-    "link": "https://bgm.tv/subject/638290"
+    "link": null,
+    "tmdb_id": "208493",
+    "tmdb_site_id": "tv/208493/season/2",
+    "tmdb_season_number": 2,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "27866",
@@ -151,7 +156,7 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/8d/c7/606263_cpB1P.jpg",
     "releaseDate": "2026-04-04",
     "mediaType": "tv",
-    "rating": "4.7",
+    "rating": "4.6",
     "description": "13话 /  2026年4月4日 / 中島政興 / WSS playground / 西海賢嗣、武井紅璃、清水海都、中島政興",
     "link": null,
     "tmdb_id": "305329",

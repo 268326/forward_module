@@ -128,15 +128,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "496391",
-    "type": "link",
+    "id": "204832",
+    "type": "tmdb",
     "title": "物理魔法使马修 三魔对争神觉者最终试验篇",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/01/04/496391_S6Pd6.jpg",
     "releaseDate": "2027-01-09",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "7.3",
     "description": "2027年1月9日 / 田中智也 / 甲本一（集英社ジャンプコミックス刊） / 古住千秋",
-    "link": "https://bgm.tv/subject/496391"
+    "link": null,
+    "tmdb_id": "204832",
+    "tmdb_site_id": "tv/204832/season/3",
+    "tmdb_season_number": 3,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "62564",

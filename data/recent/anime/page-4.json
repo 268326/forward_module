@@ -83,19 +83,17 @@
     "id": "309681",
     "type": "tmdb",
     "title": "历史之眼",
-    "posterPath": "https://image.tmdb.org/t/p/w500/lK8EwWlaMLQWH1o8fUvyvX27uZf.jpg",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/e8/ac/619074_Hdp3l.jpg",
     "releaseDate": "2027-01-08",
     "mediaType": "tv",
-    "rating": "0.0",
-    "description": "公元前4世纪。拥有丰富知识与高尚教养的青年——尤米尼斯，在结识了伟大的哲学家亚里士多德后，一同踏上了前往城邦卡尔迪亚的旅程。那里是尤米尼斯出生的故乡，也是他一切“起点”的地方——。\n\n作为名门望族的次子被抚养长大的尤米尼斯，自幼便展现出异于常人的惊人天赋。他不仅精通希腊典籍，更具备敏锐的观察力与果断的判断力，年纪轻轻便让身边的成年人们刮目相看。\n\n然而，以卡尔迪亚发生的一起突发事件为契机，尤米尼斯不得不开始直面自己的命运。\n\n航海、流浪，以及全新的邂逅……。\n\n这位在日后成为亚历山大大帝书记官的传奇人物，其漫长的“旅程”正从这里拉开序幕。",
+    "rating": "",
+    "description": "2027年1月8日 / 岩明均 (講談社「アフタヌーン」連載)",
     "link": null,
     "tmdb_id": "309681",
     "tmdb_site_id": "tv/309681",
     "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "JP"
-    ],
-    "tmdb_source": "tmdb_api"
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "73223",
@@ -120,7 +118,7 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/24/df/647220_cZZjY.jpg",
     "releaseDate": "2026-10-04",
     "mediaType": "tv",
-    "rating": "4.2",
+    "rating": "4.1",
     "description": "12话 /  2026年10月4日 / 安ドウタカシ[安藤貴史] / じゅら（講談社「ヤンマガWeb」連載中） / 岩田竜治",
     "link": null,
     "tmdb_id": "336654",
@@ -130,26 +128,38 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "633697",
-    "type": "link",
+    "id": "315880",
+    "type": "tmdb",
     "title": "祝福 BLESS",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/4c/f5/633697_Sxf4b.jpg",
     "releaseDate": "2027-01-08",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "",
     "description": "12话 /  2027年1月8日 / 北村翔太郎 / 園山ゆきの『ブレス』（講談社「月刊少年シリウス」連載） / 横山穂乃花",
-    "link": "https://bgm.tv/subject/633697"
+    "link": null,
+    "tmdb_id": "315880",
+    "tmdb_site_id": "tv/315880",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
-    "id": "502499",
-    "type": "link",
-    "title": "GROTESQQQUE -怪异-",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/f4/fc/502499_oxoci.jpg",
+    "id": "346893",
+    "type": "tmdb",
+    "title": "怪诞空间",
+    "posterPath": "https://image.tmdb.org/t/p/w500/spCJeW1IVXWZZrTGi7k3a2Of1Jj.jpg",
     "releaseDate": "2026-11-06",
-    "mediaType": "anime",
-    "rating": "6.5",
-    "description": "3话 /  2026年11月6日 / 錦織敦史 / 安野将人 / tarou2[岩崎将大] / 錦織敦史",
-    "link": "https://bgm.tv/subject/502499"
+    "mediaType": "tv",
+    "rating": "9.0",
+    "description": "一名外星人和一名公务员寻找朋友，女孩们在一场狂野的决斗中碰撞，而一个吸血鬼则游荡在一个死寂的世界里。这是这部三部曲动画合集中的故事。",
+    "link": null,
+    "tmdb_id": "346893",
+    "tmdb_site_id": "tv/346893",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [
+      "JP"
+    ],
+    "tmdb_source": "tmdb_api"
   },
   {
     "id": "126437",
@@ -158,7 +168,7 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/67/5a/555605_cLCw5.jpg",
     "releaseDate": "2026-10-04",
     "mediaType": "tv",
-    "rating": "7.5",
+    "rating": "7.6",
     "description": "12话 /  2026年10月4日 / 横山和基 / 小林有吾（小学館「ビッグスピリッツコミックス」刊） / 中武学・田口麻美・山中純子",
     "link": null,
     "tmdb_id": "126437",
@@ -355,14 +365,19 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "514926",
-    "type": "link",
+    "id": "229676",
+    "type": "tmdb",
     "title": "狼与香辛料 行商邂逅贤狼 第二季",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/47/92/514926_nV5Dm.jpg",
     "releaseDate": "2027-01-13",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "8.3",
     "description": "2027年1月13日 / 長山延好、間島崇寛 / 支倉凍砂（電撃文庫『狼と香辛料』／KADOKAWA刊） / 羽田浩二、杉本里菜",
-    "link": "https://bgm.tv/subject/514926"
+    "link": null,
+    "tmdb_id": "229676",
+    "tmdb_site_id": "tv/229676/season/2",
+    "tmdb_season_number": 2,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   }
 ]

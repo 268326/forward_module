@@ -38,7 +38,7 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/af/7e/656083_B22Yt.jpg",
     "releaseDate": "2026-10-04",
     "mediaType": "tv",
-    "rating": "5.3",
+    "rating": "5.2",
     "description": "8话 /  2026年10月4日 / ぷぅ崎ぷぅ奈",
     "link": null,
     "tmdb_id": "334504",
@@ -115,19 +115,17 @@
     "id": "339929",
     "type": "tmdb",
     "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
-    "posterPath": "https://image.tmdb.org/t/p/w500/spiN8xJ8chwK4PnCBYpmwFvsYGG.jpg",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/45/55/548133_LG86E.jpg",
     "releaseDate": "2027-01-08",
     "mediaType": "tv",
-    "rating": "0.0",
+    "rating": "2.6",
     "description": "2027年1月8日 / 柿本広大 / 信澤収、もちぶよ；动画人设：茶之原拓也、八森優香、Shin Joseph",
     "link": null,
     "tmdb_id": "339929",
     "tmdb_site_id": "tv/339929",
     "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "JP"
-    ],
-    "tmdb_source": "tmdb_api"
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "73223",
@@ -136,7 +134,7 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/be/e7/567896_QqwKj.jpg",
     "releaseDate": "2026-10-03",
     "mediaType": "tv",
-    "rating": "8.0",
+    "rating": "7.9",
     "description": "13话 /  2026年10月3日 / 種村綾隆 / 田畠裕基（集英社ジャンプコミックス刊） / 竹田逸子",
     "link": null,
     "tmdb_id": "73223",
@@ -184,7 +182,7 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/86/cd/593863_7u0XX.jpg",
     "releaseDate": "2026-10-30",
     "mediaType": "anime",
-    "rating": "7.7",
+    "rating": "7.8",
     "description": "6话 /  2026年10月30日 / 呆尾(周达炜) / 小黄(黄黎婕)、小鳄鱼、毛獭、波波",
     "link": "https://bgm.tv/subject/593863"
   },
@@ -208,20 +206,17 @@
     "id": "296551",
     "type": "tmdb",
     "title": "平屋小品",
-    "posterPath": "https://image.tmdb.org/t/p/w500/cT1ocew0MU22bvFxan1k0jsrO4i.jpg",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/78/26/572435_yzWGP.jpg",
     "releaseDate": "2027-01-09",
     "mediaType": "tv",
-    "rating": "0.0",
-    "description": "在东京打工的弘人，机缘巧合下结识了一位孤僻老婆婆。老婆婆因心肌梗塞去世后，将自己的平屋小屋留给了与她意气相投的弘人，从而展开一段充满温情与日常气息的生活故事。",
+    "rating": "",
+    "description": "2027年1月9日 / 末澤慧 / 真造圭伍（小学館「週刊ビッグコミックスピリッツ」連載中） / 浅野直之",
     "link": null,
     "tmdb_id": "296551",
     "tmdb_site_id": "tv/296551",
     "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "US",
-      "JP"
-    ],
-    "tmdb_source": "tmdb_api"
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "261305",
@@ -341,19 +336,17 @@
     "id": "284751",
     "type": "tmdb",
     "title": "在意的人不是他",
-    "posterPath": "https://image.tmdb.org/t/p/w500/iSLLR48JEorGHjmKwMyeBL0ljju.jpg",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/5b/b1/538296_RO7Of.jpg",
     "releaseDate": "2027-01-08",
     "mediaType": "tv",
-    "rating": "0.0",
+    "rating": "6.4",
     "description": "2027年1月8日 / 石浜真史 / 新井すみこ(キトラ/KADOKAWA刊) / 平山寛菜",
     "link": null,
     "tmdb_id": "284751",
     "tmdb_site_id": "tv/284751",
     "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "JP"
-    ],
-    "tmdb_source": "tmdb_api"
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "241535",

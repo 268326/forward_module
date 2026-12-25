@@ -128,33 +128,36 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "537727",
-    "type": "link",
+    "id": "284563",
+    "type": "tmdb",
     "title": "公主骑士的小白脸",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/d3/1c/537727_44Jew.jpg",
     "releaseDate": "2027-01-03",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "",
     "description": "13话 /  2027年1月3日 / 熊野千尋 / 白金透（電擊文庫 刊） / 石井久雄",
-    "link": "https://bgm.tv/subject/537727"
+    "link": null,
+    "tmdb_id": "284563",
+    "tmdb_site_id": "tv/284563",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "337733",
     "type": "tmdb",
     "title": "离巢的魔王城",
-    "posterPath": "https://image.tmdb.org/t/p/w500/7eniNBOYZSJC7JvRngPAA7UncZr.jpg",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/9f/d6/663525_8xI2E.jpg",
     "releaseDate": "2027-01-04",
     "mediaType": "tv",
-    "rating": "0.0",
-    "description": "自勇者打倒魔王、世界重归和平以来，时光已悄然流逝了十年——\n\n在曾让无数冒险者打点行装、踏上旅途的“初始村”（通称“Lv.1之村”）中，有一家名为『青橘屋』（すだち屋）的道具店，如今已沦为了闲古鸟的巢穴。即便深陷倒闭危机，店主村人（ムラビト）依然秉承亡父遗志，苦苦支撑着店铺。『青橘屋』，曾是“勇者”在讨伐魔王之旅中首家惠顾的商店，堪称“传说中的道具店”。\n\n对此深信不疑的村人，今天也照旧一边打着万事屋的零工，一边勉力维持着青橘屋的营生。而就在这样的村人面前，出现了一位拥有魔族特征——有着黄金色眼眸的神秘少女。\n\n而与她的这场相遇，即将彻底改变村人原本平凡无奇的人生……！？",
+    "rating": "",
+    "description": "2027年1月4日 / 平純 / 森下真（講談社「月刊少年マガジン」連載） / 佐藤勝行",
     "link": null,
     "tmdb_id": "337733",
     "tmdb_site_id": "tv/337733",
     "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "JP"
-    ],
-    "tmdb_source": "tmdb_api"
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "1429",
@@ -269,15 +272,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "703539",
-    "type": "link",
+    "id": "284029",
+    "type": "tmdb",
     "title": "猫与龙 第二季",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/91/41/703539_ihA4h.jpg",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/91/41/703539_7NI5e.jpg",
     "releaseDate": "2027-01-09",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "",
     "description": "2027年1月9日 / オジング / アマラ（宝島社刊）；漫画：佐々木泉（宝島社刊） / 倉員千晶、西野理恵",
-    "link": "https://bgm.tv/subject/703539"
+    "link": null,
+    "tmdb_id": "284029",
+    "tmdb_site_id": "tv/284029/season/2",
+    "tmdb_season_number": 2,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "718899",
@@ -307,15 +315,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "478555",
-    "type": "link",
+    "id": "245198",
+    "type": "tmdb",
     "title": "末世孤雄",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/81/62/478555_Z0M0y.jpg",
     "releaseDate": "2027-01-01",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "",
     "description": "2027年1月1日 / 藤代和也 / 裏地ろくろ / 石原恵(石原恵治）",
-    "link": "https://bgm.tv/subject/478555"
+    "link": null,
+    "tmdb_id": "245198",
+    "tmdb_site_id": "tv/245198",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "261868",

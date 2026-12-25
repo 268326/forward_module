@@ -1,14 +1,19 @@
 [
   {
-    "id": "567936",
-    "type": "link",
+    "id": "46195/season/5/episode/15",
+    "type": "tmdb",
     "title": "物语系列 外传季&怪物季：业物语 火怜逢我",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/2d/00/567936_vPsvZ.jpg",
     "releaseDate": "2026-12-31",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "8.5",
     "description": "2026年12月31日 / 吉澤翠 / 西尾維新『業物語』(講談社BOX) / 渡辺明夫",
-    "link": "https://bgm.tv/subject/567936"
+    "link": null,
+    "tmdb_id": "46195/season/5/episode/15",
+    "tmdb_site_id": "tv/46195/season/5/episode/15",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "309974",
@@ -113,7 +118,7 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/83/49/584847_5nM0F.jpg",
     "releaseDate": "2026-10-13",
     "mediaType": "tv",
-    "rating": "4.7",
+    "rating": "4.6",
     "description": "11话 /  2026年10月13日 / 徳野雄士 / 裕夢（小学館「ガガガ文庫」刊） / 木野下澄江",
     "link": null,
     "tmdb_id": "261343/season/1/episode/14",
@@ -171,15 +176,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "705345",
-    "type": "link",
+    "id": "286345/season/1/episode/12",
+    "type": "tmdb",
     "title": "恶女不才，请多关照 ～雏宫蝶鼠换身传～ 第2部分",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/79/ee/705345_9cxoW.jpg",
     "releaseDate": "2027-01-10",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "",
     "description": "2027年1月10日 / 山﨑みつえ / 中村颯希（一迅社ノベルス/一迅社刊） / 菊池愛",
-    "link": "https://bgm.tv/subject/705345"
+    "link": null,
+    "tmdb_id": "286345/season/1/episode/12",
+    "tmdb_site_id": "tv/286345/season/1/episode/12",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "42509",
@@ -283,7 +293,7 @@
     "id": "316891",
     "type": "tmdb",
     "title": "冷淡的佐藤同学只对我撒娇",
-    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/39/84/634708_NnWAS.jpg",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/39/84/634708_1u9Ac.jpg",
     "releaseDate": "2026-10-06",
     "mediaType": "tv",
     "rating": "5.2",

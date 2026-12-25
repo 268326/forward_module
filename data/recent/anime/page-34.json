@@ -77,15 +77,20 @@
     "tmdb_source": "tmdb_api"
   },
   {
-    "id": "700399",
-    "type": "link",
+    "id": "334591",
+    "type": "tmdb",
     "title": "SSS级重生猎人",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/84/bf/700399_018hu.jpg",
     "releaseDate": "2027-01-06",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "",
     "description": "2027年1月6日 / 桜井弘明 / 吉松孝博",
-    "link": "https://bgm.tv/subject/700399"
+    "link": null,
+    "tmdb_id": "334591",
+    "tmdb_site_id": "tv/334591",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "243430",

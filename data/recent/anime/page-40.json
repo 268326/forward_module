@@ -363,14 +363,19 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "547036",
-    "type": "link",
+    "id": "258994",
+    "type": "tmdb",
     "title": "我的可爱对黑岩目高不管用 第二季",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/97/81/547036_BRemr.jpg",
     "releaseDate": "2027-01-05",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "",
     "description": "2027年1月5日 / 奥村よしあき / 久世蘭（講談社「週刊少年マガジン」連載） / 渡辺まゆみ",
-    "link": "https://bgm.tv/subject/547036"
+    "link": null,
+    "tmdb_id": "258994",
+    "tmdb_site_id": "tv/258994/season/2",
+    "tmdb_season_number": 2,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   }
 ]

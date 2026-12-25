@@ -48,15 +48,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "548905",
-    "type": "link",
+    "id": "205050/season/1/episode/51",
+    "type": "tmdb",
     "title": "香格里拉边境 第三季",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/09/d6/548905_cAIiC.jpg",
     "releaseDate": "2027-01-10",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "7.2",
     "description": "2027年1月10日 / 大木比呂 / 硬梨菜・不二涼介（講談社「週刊少年マガジン」連載） / 倉島亜由美",
-    "link": "https://bgm.tv/subject/548905"
+    "link": null,
+    "tmdb_id": "205050/season/1/episode/51",
+    "tmdb_site_id": "tv/205050/season/1/episode/51",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "300112",
@@ -301,15 +306,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "663533",
-    "type": "link",
+    "id": "326467",
+    "type": "tmdb",
     "title": "用锅子挡子弹的同时",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/f2/d9/663533_mF392.jpg",
     "releaseDate": "2027-01-05",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "",
     "description": "2027年1月5日 / 平岡正浩 / 青木潤太朗／作画：森山慎（KADOKAWA） / 大山夏輝",
-    "link": "https://bgm.tv/subject/663533"
+    "link": null,
+    "tmdb_id": "326467",
+    "tmdb_site_id": "tv/326467",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "271576",
