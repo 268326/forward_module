@@ -20,6 +20,21 @@
     "tmdb_source": "bangumi_data"
   },
   {
+    "id": "715907",
+    "type": "link",
+    "title": "罗德岛学院",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/b4/fc/715907_1Llil.jpg",
+    "releaseDate": "2026-10-25",
+    "mediaType": "anime",
+    "rating": "6.8",
+    "description": "[星期日]",
+    "link": "http://bgm.tv/subject/715907",
+    "bgm_id": "715907",
+    "bgm_score": 6.8,
+    "bgm_rating_total": 21,
+    "bgm_weekday_id": 7
+  },
+  {
     "id": "538631",
     "type": "link",
     "title": "降世神通：七个避风港 第一季",
@@ -33,21 +48,6 @@
     "bgm_score": 6.5,
     "bgm_rating_total": 20,
     "bgm_weekday_id": 5
-  },
-  {
-    "id": "715907",
-    "type": "link",
-    "title": "罗德岛学院",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/b4/fc/715907_1Llil.jpg",
-    "releaseDate": "2026-10-25",
-    "mediaType": "anime",
-    "rating": "6.8",
-    "description": "[星期日]",
-    "link": "http://bgm.tv/subject/715907",
-    "bgm_id": "715907",
-    "bgm_score": 6.8,
-    "bgm_rating_total": 20,
-    "bgm_weekday_id": 7
   },
   {
     "id": "700678",
@@ -190,6 +190,21 @@
     "bgm_weekday_id": 3
   },
   {
+    "id": "716967",
+    "type": "link",
+    "title": "乱世千金倪亚‧利斯顿 迷你动画",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/43/67/716967_cp68P.jpg",
+    "releaseDate": "2026-10-15",
+    "mediaType": "anime",
+    "rating": "6.7",
+    "description": "[星期四]",
+    "link": "http://bgm.tv/subject/716967",
+    "bgm_id": "716967",
+    "bgm_score": 6.7,
+    "bgm_rating_total": 6,
+    "bgm_weekday_id": 4
+  },
+  {
     "id": "632061",
     "type": "link",
     "title": "决斗大师 LOST ～断罪的少年～",
@@ -246,21 +261,6 @@
     "link": "http://bgm.tv/subject/705980",
     "bgm_id": "705980",
     "bgm_score": 7.2,
-    "bgm_rating_total": 5,
-    "bgm_weekday_id": 4
-  },
-  {
-    "id": "716967",
-    "type": "link",
-    "title": "乱世千金倪亚‧利斯顿 迷你动画",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/43/67/716967_cp68P.jpg",
-    "releaseDate": "2026-10-15",
-    "mediaType": "anime",
-    "rating": "7.0",
-    "description": "[星期四]",
-    "link": "http://bgm.tv/subject/716967",
-    "bgm_id": "716967",
-    "bgm_score": 7.0,
     "bgm_rating_total": 5,
     "bgm_weekday_id": 4
   },
