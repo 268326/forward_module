@@ -120,7 +120,7 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/55/e2/568244_e64dA.jpg",
     "releaseDate": "2026-10-02",
     "mediaType": "tv",
-    "rating": "7.0",
+    "rating": "6.9",
     "description": "12话 /  2026年10月2日 / 筆坂明規 / 日向夏（ヒーロー文庫／イマジカインフォス刊） / 中谷友紀子",
     "link": null,
     "tmdb_id": "220542/season/1/episode/49",
@@ -152,7 +152,7 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/a6/a8/718694_o0TAd.jpg",
     "releaseDate": "2026-12-27",
     "mediaType": "tv",
-    "rating": "8.0",
+    "rating": "7.6",
     "description": "18话 /  2026年12月27日 / 佐藤竜雄 / 水上悟志『スピリットサークル』（少年画報社刊） / 藤本さとる",
     "link": null,
     "tmdb_id": "341099",
@@ -306,22 +306,15 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "346893",
-    "type": "tmdb",
-    "title": "怪诞空间",
-    "posterPath": "https://image.tmdb.org/t/p/w500/spCJeW1IVXWZZrTGi7k3a2Of1Jj.jpg",
+    "id": "502499",
+    "type": "link",
+    "title": "GROTESQQQUE -怪异-",
+    "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/f4/fc/502499_oxoci.jpg",
     "releaseDate": "2026-11-06",
-    "mediaType": "tv",
-    "rating": "7.5",
-    "description": "一名外星人和一名公务员寻找朋友，女孩们在一场狂野的决斗中碰撞，而一个吸血鬼则游荡在一个死寂的世界里。这是这部三部曲动画合集中的故事。",
-    "link": null,
-    "tmdb_id": "346893",
-    "tmdb_site_id": "tv/346893",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [
-      "JP"
-    ],
-    "tmdb_source": "tmdb_api"
+    "mediaType": "anime",
+    "rating": "6.4",
+    "description": "3话 /  2026年11月6日 / 錦織敦史 / 安野将人 / tarou2[岩崎将大] / 錦織敦史",
+    "link": "https://bgm.tv/subject/502499"
   },
   {
     "id": "1614539",
