@@ -31,7 +31,7 @@
     "link": "http://bgm.tv/subject/715907",
     "bgm_id": "715907",
     "bgm_score": 6.7,
-    "bgm_rating_total": 22,
+    "bgm_rating_total": 23,
     "bgm_weekday_id": 7
   },
   {
@@ -116,12 +116,12 @@
     "posterPath": "http://lain.bgm.tv/pic/cover/l/43/67/716967_cp68P.jpg",
     "releaseDate": "2026-10-15",
     "mediaType": "anime",
-    "rating": "6.5",
+    "rating": "6.3",
     "description": "[星期四]",
     "link": "http://bgm.tv/subject/716967",
     "bgm_id": "716967",
-    "bgm_score": 6.5,
-    "bgm_rating_total": 8,
+    "bgm_score": 6.3,
+    "bgm_rating_total": 9,
     "bgm_weekday_id": 4
   },
   {
@@ -175,6 +175,21 @@
     "bgm_weekday_id": 7
   },
   {
+    "id": "632061",
+    "type": "link",
+    "title": "决斗大师 LOST ～断罪的少年～",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/93/3c/632061_9qy7P.jpg",
+    "releaseDate": "2026-10-09",
+    "mediaType": "anime",
+    "rating": "6.1",
+    "description": "[星期五]",
+    "link": "http://bgm.tv/subject/632061",
+    "bgm_id": "632061",
+    "bgm_score": 6.1,
+    "bgm_rating_total": 7,
+    "bgm_weekday_id": 5
+  },
+  {
     "id": "688797",
     "type": "link",
     "title": "数码宝贝30周年纪念：我们选出的最佳冒险",
@@ -218,21 +233,6 @@
     "bgm_score": 4.2,
     "bgm_rating_total": 6,
     "bgm_weekday_id": 3
-  },
-  {
-    "id": "632061",
-    "type": "link",
-    "title": "决斗大师 LOST ～断罪的少年～",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/93/3c/632061_9qy7P.jpg",
-    "releaseDate": "2026-10-09",
-    "mediaType": "anime",
-    "rating": "6.5",
-    "description": "[星期五]",
-    "link": "http://bgm.tv/subject/632061",
-    "bgm_id": "632061",
-    "bgm_score": 6.5,
-    "bgm_rating_total": 6,
-    "bgm_weekday_id": 5
   },
   {
     "id": "717907",

@@ -26,7 +26,7 @@
     "link": null,
     "bgm_id": "544378",
     "bgm_score": 4.4,
-    "bgm_rating_total": 51,
+    "bgm_rating_total": 57,
     "bgm_weekday_id": 2,
     "tmdb_id": "316551",
     "tmdb_site_id": "tv/316551",
@@ -46,7 +46,7 @@
     "link": "http://bgm.tv/subject/449346",
     "bgm_id": "449346",
     "bgm_score": 6.2,
-    "bgm_rating_total": 37,
+    "bgm_rating_total": 38,
     "bgm_weekday_id": 4
   },
   {
@@ -56,12 +56,12 @@
     "posterPath": "http://lain.bgm.tv/pic/cover/l/44/89/707667_JL0l8.jpg",
     "releaseDate": "2026-10-05",
     "mediaType": "anime",
-    "rating": "5.9",
+    "rating": "6.0",
     "description": "[星期一]",
     "link": "http://bgm.tv/subject/707667",
     "bgm_id": "707667",
-    "bgm_score": 5.9,
-    "bgm_rating_total": 31,
+    "bgm_score": 6.0,
+    "bgm_rating_total": 32,
     "bgm_weekday_id": 1
   },
   {
@@ -86,12 +86,12 @@
     "posterPath": "http://lain.bgm.tv/pic/cover/l/43/67/716967_cp68P.jpg",
     "releaseDate": "2026-10-15",
     "mediaType": "anime",
-    "rating": "6.5",
+    "rating": "6.3",
     "description": "[星期四]",
     "link": "http://bgm.tv/subject/716967",
     "bgm_id": "716967",
-    "bgm_score": 6.5,
-    "bgm_rating_total": 8,
+    "bgm_score": 6.3,
+    "bgm_rating_total": 9,
     "bgm_weekday_id": 4
   },
   {
@@ -205,6 +205,21 @@
     "bgm_weekday_id": 1
   },
   {
+    "id": "716367",
+    "type": "link",
+    "title": "歯ならび～ズ",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/97/3a/716367_cx1FD.jpg",
+    "releaseDate": "2026-10-26",
+    "mediaType": "anime",
+    "rating": "2.0",
+    "description": "[星期一]",
+    "link": "http://bgm.tv/subject/716367",
+    "bgm_id": "716367",
+    "bgm_score": 2.0,
+    "bgm_rating_total": 1,
+    "bgm_weekday_id": 1
+  },
+  {
     "id": "704737",
     "type": "link",
     "title": "シルバニアファミリー フレアのカラフル・エブリデイ",
@@ -252,21 +267,6 @@
     "description": "[星期一]",
     "link": "http://bgm.tv/subject/713654",
     "bgm_id": "713654",
-    "bgm_score": 0,
-    "bgm_rating_total": 0,
-    "bgm_weekday_id": 1
-  },
-  {
-    "id": "716367",
-    "type": "link",
-    "title": "歯ならび～ズ",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/97/3a/716367_cx1FD.jpg",
-    "releaseDate": "2026-10-26",
-    "mediaType": "anime",
-    "rating": "N/A",
-    "description": "[星期一]",
-    "link": "http://bgm.tv/subject/716367",
-    "bgm_id": "716367",
     "bgm_score": 0,
     "bgm_rating_total": 0,
     "bgm_weekday_id": 1
