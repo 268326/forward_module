@@ -11,7 +11,7 @@
     "link": null,
     "bgm_id": "638081",
     "bgm_score": 5.0,
-    "bgm_rating_total": 24,
+    "bgm_rating_total": 25,
     "bgm_weekday_id": 7,
     "tmdb_id": "337290",
     "tmdb_site_id": "tv/337290",
@@ -35,21 +35,6 @@
     "bgm_weekday_id": 7
   },
   {
-    "id": "538631",
-    "type": "link",
-    "title": "降世神通：七个避风港 第一季",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/17/cc/538631_ll0LH.jpg",
-    "releaseDate": "2026-10-09",
-    "mediaType": "anime",
-    "rating": "6.5",
-    "description": "[星期五]",
-    "link": "http://bgm.tv/subject/538631",
-    "bgm_id": "538631",
-    "bgm_score": 6.5,
-    "bgm_rating_total": 20,
-    "bgm_weekday_id": 5
-  },
-  {
     "id": "700678",
     "type": "link",
     "title": "闹鬼酒店 第二季",
@@ -61,6 +46,21 @@
     "link": "http://bgm.tv/subject/700678",
     "bgm_id": "700678",
     "bgm_score": 6.9,
+    "bgm_rating_total": 21,
+    "bgm_weekday_id": 5
+  },
+  {
+    "id": "538631",
+    "type": "link",
+    "title": "降世神通：七个避风港 第一季",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/17/cc/538631_ll0LH.jpg",
+    "releaseDate": "2026-10-09",
+    "mediaType": "anime",
+    "rating": "6.5",
+    "description": "[星期五]",
+    "link": "http://bgm.tv/subject/538631",
+    "bgm_id": "538631",
+    "bgm_score": 6.5,
     "bgm_rating_total": 20,
     "bgm_weekday_id": 5
   },
@@ -108,6 +108,21 @@
     "bgm_score": 3.9,
     "bgm_rating_total": 10,
     "bgm_weekday_id": 1
+  },
+  {
+    "id": "716967",
+    "type": "link",
+    "title": "乱世千金倪亚‧利斯顿 迷你动画",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/43/67/716967_cp68P.jpg",
+    "releaseDate": "2026-10-15",
+    "mediaType": "anime",
+    "rating": "6.5",
+    "description": "[星期四]",
+    "link": "http://bgm.tv/subject/716967",
+    "bgm_id": "716967",
+    "bgm_score": 6.5,
+    "bgm_rating_total": 8,
+    "bgm_weekday_id": 4
   },
   {
     "id": "337195",
@@ -158,21 +173,6 @@
     "bgm_score": 5.4,
     "bgm_rating_total": 8,
     "bgm_weekday_id": 7
-  },
-  {
-    "id": "716967",
-    "type": "link",
-    "title": "乱世千金倪亚‧利斯顿 迷你动画",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/43/67/716967_cp68P.jpg",
-    "releaseDate": "2026-10-15",
-    "mediaType": "anime",
-    "rating": "6.6",
-    "description": "[星期四]",
-    "link": "http://bgm.tv/subject/716967",
-    "bgm_id": "716967",
-    "bgm_score": 6.6,
-    "bgm_rating_total": 7,
-    "bgm_weekday_id": 4
   },
   {
     "id": "688797",
