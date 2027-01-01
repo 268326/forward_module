@@ -125,19 +125,24 @@
     "bgm_weekday_id": 2
   },
   {
-    "id": "712545",
-    "type": "link",
+    "id": "194916/season/1/episode/383",
+    "type": "tmdb",
     "title": "吉伊卡哇 第3期",
     "posterPath": "http://lain.bgm.tv/pic/cover/l/5d/52/712545_ZDPJj.jpg",
     "releaseDate": "2027-01-05",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "N/A",
     "description": "[星期二]",
-    "link": "http://bgm.tv/subject/712545",
+    "link": null,
     "bgm_id": "712545",
     "bgm_score": 0,
     "bgm_rating_total": 0,
-    "bgm_weekday_id": 2
+    "bgm_weekday_id": 2,
+    "tmdb_id": "194916/season/1/episode/383",
+    "tmdb_site_id": "tv/194916/season/1/episode/383",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "475065",

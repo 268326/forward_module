@@ -128,15 +128,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "499474",
-    "type": "link",
+    "id": "105009/season/1/episode/51",
+    "type": "tmdb",
     "title": "东京复仇者 三天战争篇",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/0f/d4/499474_bheyE.jpg",
     "releaseDate": "2026-10-02",
-    "mediaType": "anime",
-    "rating": "5.6",
+    "mediaType": "tv",
+    "rating": "5.7",
     "description": "13话 /  2026年10月2日 / 小平麻紀 / 和久井健（講談社「週刊少年マガジン」連載） / 大貫健一、太田恵子、露木愛里、高倉香恵",
-    "link": "https://bgm.tv/subject/499474"
+    "link": null,
+    "tmdb_id": "105009/season/1/episode/51",
+    "tmdb_site_id": "tv/105009/season/1/episode/51",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "231873",
@@ -225,8 +230,8 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/30/3e/627283_r38zB.jpg",
     "releaseDate": "2027-01-08",
     "mediaType": "tv",
-    "rating": "",
-    "description": "2027年1月8日 / 葛谷直行 / 琴子；作画：花宮かなめ / 柿畑文乃、 関田有紀子",
+    "rating": "5.0",
+    "description": "2027年1月8日 / 葛谷直行 / 琴子；作画：花宮かなめ（制作：Minto Studio；発行：weavin／NTTドコモ） / 柿畑文乃、関田有紀子、郁山想",
     "link": null,
     "tmdb_id": "336994",
     "tmdb_site_id": "tv/336994",

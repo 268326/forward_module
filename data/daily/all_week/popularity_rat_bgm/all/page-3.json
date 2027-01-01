@@ -210,6 +210,26 @@
     "bgm_weekday_id": 5
   },
   {
+    "id": "255083/season/1/episode/11",
+    "type": "tmdb",
+    "title": "我们这一家NEXT 新系列",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/10/1e/699479_TTtTb.jpg",
+    "releaseDate": "2027-01-01",
+    "mediaType": "tv",
+    "rating": "7.0",
+    "description": "[星期五]",
+    "link": null,
+    "bgm_id": "699479",
+    "bgm_score": 7.0,
+    "bgm_rating_total": 1,
+    "bgm_weekday_id": 5,
+    "tmdb_id": "255083/season/1/episode/11",
+    "tmdb_site_id": "tv/255083/season/1/episode/11",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
     "id": "577227",
     "type": "link",
     "title": "诡秘之主 无面人篇 上半部",
@@ -350,19 +370,24 @@
     "bgm_weekday_id": 2
   },
   {
-    "id": "712545",
-    "type": "link",
+    "id": "194916/season/1/episode/383",
+    "type": "tmdb",
     "title": "吉伊卡哇 第3期",
     "posterPath": "http://lain.bgm.tv/pic/cover/l/5d/52/712545_ZDPJj.jpg",
     "releaseDate": "2027-01-05",
-    "mediaType": "anime",
+    "mediaType": "tv",
     "rating": "N/A",
     "description": "[星期二]",
-    "link": "http://bgm.tv/subject/712545",
+    "link": null,
     "bgm_id": "712545",
     "bgm_score": 0,
     "bgm_rating_total": 0,
-    "bgm_weekday_id": 2
+    "bgm_weekday_id": 2,
+    "tmdb_id": "194916/season/1/episode/383",
+    "tmdb_site_id": "tv/194916/season/1/episode/383",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "475065",
@@ -413,20 +438,5 @@
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "717375",
-    "type": "link",
-    "title": "永生 第六季",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/e9/1b/717375_yAT8z.jpg",
-    "releaseDate": "2027-01-27",
-    "mediaType": "anime",
-    "rating": "N/A",
-    "description": "[星期三]",
-    "link": "http://bgm.tv/subject/717375",
-    "bgm_id": "717375",
-    "bgm_score": 0,
-    "bgm_rating_total": 0,
-    "bgm_weekday_id": 3
   }
 ]

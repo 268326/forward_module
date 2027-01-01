@@ -176,17 +176,17 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "311073",
+    "id": "620249",
     "type": "tmdb",
     "title": "罗小黑战记",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/9d/51/13603_hwDMr.jpg",
     "releaseDate": "2011-03-17",
-    "mediaType": "tv",
+    "mediaType": "movie",
     "rating": "7.8",
     "description": "28话 /  2011年3月17日 / 木头(MTJJ) / 鼻涕炒肝ZC",
     "link": null,
-    "tmdb_id": "311073",
-    "tmdb_site_id": "tv/311073",
+    "tmdb_id": "620249",
+    "tmdb_site_id": "movie/620249",
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"

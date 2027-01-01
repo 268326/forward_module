@@ -1,5 +1,20 @@
 [
   {
+    "id": "717375",
+    "type": "link",
+    "title": "永生 第六季",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/e9/1b/717375_yAT8z.jpg",
+    "releaseDate": "2027-01-27",
+    "mediaType": "anime",
+    "rating": "N/A",
+    "description": "[星期三]",
+    "link": "http://bgm.tv/subject/717375",
+    "bgm_id": "717375",
+    "bgm_score": 0,
+    "bgm_rating_total": 0,
+    "bgm_weekday_id": 3
+  },
+  {
     "id": "735151",
     "type": "link",
     "title": "Kiff Season 3",
@@ -58,21 +73,6 @@
     "bgm_score": 0,
     "bgm_rating_total": 0,
     "bgm_weekday_id": 4
-  },
-  {
-    "id": "699479",
-    "type": "link",
-    "title": "我们这一家NEXT 新系列",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/10/1e/699479_TTtTb.jpg",
-    "releaseDate": "2027-01-01",
-    "mediaType": "anime",
-    "rating": "N/A",
-    "description": "[星期五]",
-    "link": "http://bgm.tv/subject/699479",
-    "bgm_id": "699479",
-    "bgm_score": 0,
-    "bgm_rating_total": 0,
-    "bgm_weekday_id": 5
   },
   {
     "id": "737915",

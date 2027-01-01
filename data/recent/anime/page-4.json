@@ -102,7 +102,7 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/a0/ce/609035_159As.jpg",
     "releaseDate": "2027-01-06",
     "mediaType": "tv",
-    "rating": "5.6",
+    "rating": "5.3",
     "description": "2027年1月6日 / 稲葉友紀 / 榊原モンショー／漫画：kanco / 吉川佳織",
     "link": null,
     "tmdb_id": "306120",
@@ -224,7 +224,7 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "315880",
+    "id": "207332",
     "type": "tmdb",
     "title": "坂本日常 第二季",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/99/e4/616760_x9Xe3.jpg",
@@ -233,8 +233,8 @@
     "rating": "7.4",
     "description": "2027年1月18日 / 中島大輔 / 鈴木祐斗（集英社「週刊少年ジャンプ」連載） / 森山洋",
     "link": null,
-    "tmdb_id": "315880",
-    "tmdb_site_id": "tv/315880/season/2",
+    "tmdb_id": "207332",
+    "tmdb_site_id": "tv/207332/season/2",
     "tmdb_season_number": 2,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
@@ -278,7 +278,7 @@
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/b3/26/541285_CYBZc.jpg",
     "releaseDate": "2026-07-07",
     "mediaType": "tv",
-    "rating": "6.6",
+    "rating": "6.5",
     "description": "13话 /  2026年7月7日 / 友田康 / あおのなち（コミック百合姫／一迅社刊） / 油布京子",
     "link": null,
     "tmdb_id": "285574",
@@ -336,15 +336,20 @@
     "tmdb_source": "bangumi_data"
   },
   {
-    "id": "708167",
-    "type": "link",
+    "id": "347386",
+    "type": "tmdb",
     "title": "至燃×至死 死神与我的异常之恋",
     "posterPath": "https://lain.bgm.tv/r/400/pic/cover/l/2d/d7/708167_bjrtL.jpg",
     "releaseDate": "2027-01-05",
-    "mediaType": "anime",
-    "rating": "6.3",
+    "mediaType": "tv",
+    "rating": "6.4",
     "description": "2027年1月5日 / 櫛谷健太 / モンスターストライク / 坂﨑忠(坂崎忠)",
-    "link": "https://bgm.tv/subject/708167"
+    "link": null,
+    "tmdb_id": "347386",
+    "tmdb_site_id": "tv/347386",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
   },
   {
     "id": "333622",
