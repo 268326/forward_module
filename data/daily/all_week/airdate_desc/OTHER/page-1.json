@@ -95,6 +95,21 @@
     "bgm_weekday_id": 6
   },
   {
+    "id": "624692",
+    "type": "link",
+    "title": "羊羊与灰太狼之风卷围城",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/36/ff/624692_6X9xO.jpg",
+    "releaseDate": "2027-01-15",
+    "mediaType": "anime",
+    "rating": "10.0",
+    "description": "[星期五]",
+    "link": "http://bgm.tv/subject/624692",
+    "bgm_id": "624692",
+    "bgm_score": 10.0,
+    "bgm_rating_total": 1,
+    "bgm_weekday_id": 5
+  },
+  {
     "id": "607336",
     "type": "link",
     "title": "良药",
@@ -400,21 +415,6 @@
     "description": "[星期日]",
     "link": "http://bgm.tv/subject/664276",
     "bgm_id": "664276",
-    "bgm_score": 0,
-    "bgm_rating_total": 0,
-    "bgm_weekday_id": 7
-  },
-  {
-    "id": "664283",
-    "type": "link",
-    "title": "モモモ！ニニモ",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/be/ef/664283_rt44y.jpg",
-    "releaseDate": "2027-01-10",
-    "mediaType": "anime",
-    "rating": "N/A",
-    "description": "[星期日]",
-    "link": "http://bgm.tv/subject/664283",
-    "bgm_id": "664283",
     "bgm_score": 0,
     "bgm_rating_total": 0,
     "bgm_weekday_id": 7

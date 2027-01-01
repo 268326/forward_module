@@ -95,6 +95,21 @@
     "bgm_weekday_id": 6
   },
   {
+    "id": "624692",
+    "type": "link",
+    "title": "羊羊与灰太狼之风卷围城",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/36/ff/624692_6X9xO.jpg",
+    "releaseDate": "2027-01-15",
+    "mediaType": "anime",
+    "rating": "10.0",
+    "description": "[星期五]",
+    "link": "http://bgm.tv/subject/624692",
+    "bgm_id": "624692",
+    "bgm_score": 10.0,
+    "bgm_rating_total": 1,
+    "bgm_weekday_id": 5
+  },
+  {
     "id": "345507",
     "type": "tmdb",
     "title": "人匠",
@@ -410,20 +425,5 @@
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "664276",
-    "type": "link",
-    "title": "じょせまる",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/e0/b4/664276_5kvK7.jpg",
-    "releaseDate": "2027-01-10",
-    "mediaType": "anime",
-    "rating": "N/A",
-    "description": "[星期日]",
-    "link": "http://bgm.tv/subject/664276",
-    "bgm_id": "664276",
-    "bgm_score": 0,
-    "bgm_rating_total": 0,
-    "bgm_weekday_id": 7
   }
 ]

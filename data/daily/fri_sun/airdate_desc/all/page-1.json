@@ -15,6 +15,21 @@
     "bgm_weekday_id": 6
   },
   {
+    "id": "624692",
+    "type": "link",
+    "title": "羊羊与灰太狼之风卷围城",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/36/ff/624692_6X9xO.jpg",
+    "releaseDate": "2027-01-15",
+    "mediaType": "anime",
+    "rating": "10.0",
+    "description": "[星期五]",
+    "link": "http://bgm.tv/subject/624692",
+    "bgm_id": "624692",
+    "bgm_score": 10.0,
+    "bgm_rating_total": 1,
+    "bgm_weekday_id": 5
+  },
+  {
     "id": "345507",
     "type": "tmdb",
     "title": "人匠",
@@ -248,7 +263,7 @@
     "link": null,
     "bgm_id": "705345",
     "bgm_score": 7.5,
-    "bgm_rating_total": 13,
+    "bgm_rating_total": 14,
     "bgm_weekday_id": 7,
     "tmdb_id": "286345/season/1/episode/12",
     "tmdb_site_id": "tv/286345/season/1/episode/12",
@@ -313,12 +328,12 @@
     "posterPath": "http://lain.bgm.tv/pic/cover/l/78/26/572435_yzWGP.jpg",
     "releaseDate": "2027-01-09",
     "mediaType": "tv",
-    "rating": "7.3",
+    "rating": "7.4",
     "description": "[星期六]",
     "link": null,
     "bgm_id": "572435",
-    "bgm_score": 7.3,
-    "bgm_rating_total": 9,
+    "bgm_score": 7.4,
+    "bgm_rating_total": 10,
     "bgm_weekday_id": 6,
     "tmdb_id": "296551",
     "tmdb_site_id": "tv/296551",
@@ -420,20 +435,5 @@
     "tmdb_season_number": 2,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
-  },
-  {
-    "id": "640766",
-    "type": "link",
-    "title": "カードファイト!! ヴァンガード ベールリフト",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/1b/ca/640766_O7eQ7.jpg",
-    "releaseDate": "2027-01-09",
-    "mediaType": "anime",
-    "rating": "N/A",
-    "description": "[星期六]",
-    "link": "http://bgm.tv/subject/640766",
-    "bgm_id": "640766",
-    "bgm_score": 0,
-    "bgm_rating_total": 0,
-    "bgm_weekday_id": 6
   }
 ]
