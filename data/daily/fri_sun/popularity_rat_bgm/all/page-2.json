@@ -60,6 +60,26 @@
     "tmdb_source": "bangumi_data"
   },
   {
+    "id": "255083/season/1/episode/11",
+    "type": "tmdb",
+    "title": "我们这一家NEXT 新系列",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/10/1e/699479_TTtTb.jpg",
+    "releaseDate": "2027-01-01",
+    "mediaType": "tv",
+    "rating": "4.0",
+    "description": "[星期五]",
+    "link": null,
+    "bgm_id": "699479",
+    "bgm_score": 4.0,
+    "bgm_rating_total": 2,
+    "bgm_weekday_id": 5,
+    "tmdb_id": "255083/season/1/episode/11",
+    "tmdb_site_id": "tv/255083/season/1/episode/11",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
     "id": "313394",
     "type": "tmdb",
     "title": "悠久愚者阿兹利的贤者之道",
@@ -133,26 +153,6 @@
     "bgm_score": 10.0,
     "bgm_rating_total": 1,
     "bgm_weekday_id": 5
-  },
-  {
-    "id": "255083/season/1/episode/11",
-    "type": "tmdb",
-    "title": "我们这一家NEXT 新系列",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/10/1e/699479_TTtTb.jpg",
-    "releaseDate": "2027-01-01",
-    "mediaType": "tv",
-    "rating": "7.0",
-    "description": "[星期五]",
-    "link": null,
-    "bgm_id": "699479",
-    "bgm_score": 7.0,
-    "bgm_rating_total": 1,
-    "bgm_weekday_id": 5,
-    "tmdb_id": "255083/season/1/episode/11",
-    "tmdb_site_id": "tv/255083/season/1/episode/11",
-    "tmdb_season_number": null,
-    "tmdb_origin_countries": [],
-    "tmdb_source": "bangumi_data"
   },
   {
     "id": "577227",
@@ -243,6 +243,21 @@
     "tmdb_season_number": null,
     "tmdb_origin_countries": [],
     "tmdb_source": "bangumi_data"
+  },
+  {
+    "id": "718899",
+    "type": "link",
+    "title": "迷途偶像地狱变",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/a7/a6/718899_V7yAg.jpg",
+    "releaseDate": "2027-01-03",
+    "mediaType": "anime",
+    "rating": "9.0",
+    "description": "[星期日]",
+    "link": "http://bgm.tv/subject/718899",
+    "bgm_id": "718899",
+    "bgm_score": 9.0,
+    "bgm_rating_total": 1,
+    "bgm_weekday_id": 7
   },
   {
     "id": "737915",
@@ -367,21 +382,6 @@
     "description": "[星期日]",
     "link": "http://bgm.tv/subject/695996",
     "bgm_id": "695996",
-    "bgm_score": 0,
-    "bgm_rating_total": 0,
-    "bgm_weekday_id": 7
-  },
-  {
-    "id": "718899",
-    "type": "link",
-    "title": "迷途偶像地狱变",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/a7/a6/718899_V7yAg.jpg",
-    "releaseDate": "2027-01-03",
-    "mediaType": "anime",
-    "rating": "N/A",
-    "description": "[星期日]",
-    "link": "http://bgm.tv/subject/718899",
-    "bgm_id": "718899",
     "bgm_score": 0,
     "bgm_rating_total": 0,
     "bgm_weekday_id": 7

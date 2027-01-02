@@ -1,5 +1,25 @@
 [
   {
+    "id": "334591",
+    "type": "tmdb",
+    "title": "SSS级重生猎人",
+    "posterPath": "http://lain.bgm.tv/pic/cover/l/84/bf/700399_018hu.jpg",
+    "releaseDate": "2027-01-06",
+    "mediaType": "tv",
+    "rating": "N/A",
+    "description": "[星期三]",
+    "link": null,
+    "bgm_id": "700399",
+    "bgm_score": 0,
+    "bgm_rating_total": 0,
+    "bgm_weekday_id": 3,
+    "tmdb_id": "334591",
+    "tmdb_site_id": "tv/334591",
+    "tmdb_season_number": null,
+    "tmdb_origin_countries": [],
+    "tmdb_source": "bangumi_data"
+  },
+  {
     "id": "717375",
     "type": "link",
     "title": "永生 第六季",
@@ -175,21 +195,6 @@
     "description": "[星期日]",
     "link": "http://bgm.tv/subject/695996",
     "bgm_id": "695996",
-    "bgm_score": 0,
-    "bgm_rating_total": 0,
-    "bgm_weekday_id": 7
-  },
-  {
-    "id": "718899",
-    "type": "link",
-    "title": "迷途偶像地狱变",
-    "posterPath": "http://lain.bgm.tv/pic/cover/l/a7/a6/718899_V7yAg.jpg",
-    "releaseDate": "2027-01-03",
-    "mediaType": "anime",
-    "rating": "N/A",
-    "description": "[星期日]",
-    "link": "http://bgm.tv/subject/718899",
-    "bgm_id": "718899",
     "bgm_score": 0,
     "bgm_rating_total": 0,
     "bgm_weekday_id": 7
